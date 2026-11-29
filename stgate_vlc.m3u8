@@ -1,30 +1,384 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Charlotte Hornets | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Brooklyn Nets vs Charlotte Hornets | English (STGATE)
+#EXTINF:-1 tvg-chno="1" tvg-id="Live.Event.us" tvg-name="[ARG_1] Independiente vs Vélez Sarsfield | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[ARG_1] Independiente vs Vélez Sarsfield | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401936353
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401936353
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401936353/index.m3u8?st=d6CSo7rUUdcbQgMROCmscw&e=1795931417
+
+#EXTINF:-1 tvg-chno="2" tvg-id="Live.Event.us" tvg-name="[ARG_1] River Plate vs Instituto (Córdoba) | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[ARG_1] River Plate vs Instituto (Córdoba) | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401936413
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401936413
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401936413/index.m3u8?st=8kr5NoLNu59SKR1ls0uMQg&e=1795931421
+
+#EXTINF:-1 tvg-chno="3" tvg-id="Live.Event.us" tvg-name="[AUT_1] TSV Hartberg vs SV Josko Ried | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[AUT_1] TSV Hartberg vs SV Josko Ried | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401881741
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401881741
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401881741/index.m3u8?st=UluwYVFb7hVfsXhPN-OElw&e=1795931433
+
+#EXTINF:-1 tvg-chno="4" tvg-id="Live.Event.us" tvg-name="[AUT_1] WSG Swarovski Tirol vs SK Sturm Graz | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[AUT_1] WSG Swarovski Tirol vs SK Sturm Graz | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401881743
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401881743
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401881743/index.m3u8?st=auoabybL_SCT49elCCSCpg&e=1795931432
+
+#EXTINF:-1 tvg-chno="5" tvg-id="Live.Event.us" tvg-name="[BRA_1] Bahia vs Botafogo | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[BRA_1] Bahia vs Botafogo | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401841336
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401841336
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401841336/index.m3u8?st=iZhFZZCe5tp-zONMWunXKA&e=1795931420
+
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] RB Leipzig vs SC Freiburg | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] RB Leipzig vs SC Freiburg | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401884724
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401884724
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401884724/index.m3u8?st=a-yrEN7G7DjqN4YqdIUiMA&e=1795931437
+
+#EXTINF:-1 tvg-chno="7" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Arizona State Sun Devils vs Arizona Wildcats | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Arizona State Sun Devils vs Arizona Wildcats | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401856873
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401856873
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401856873/index.m3u8?st=tl2RrVE3qa_pIIRUelokFg&e=1795931383
+
+#EXTINF:-1 tvg-chno="8" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Auburn Tigers vs Alabama Crimson Tide | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Auburn Tigers vs Alabama Crimson Tide | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401856757
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401856757
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401856757/index.m3u8?st=ic8fsCkrm4WBRI4S1NndUQ&e=1795931381
+
+#EXTINF:-1 tvg-chno="9" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Baylor Bears vs Houston Cougars | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Baylor Bears vs Houston Cougars | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401856874
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401856874
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401856874/index.m3u8?st=RTyfLeItYRyf-Hwe0LpVqA&e=1795931384
+
+#EXTINF:-1 tvg-chno="10" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Boise State Broncos vs Colorado State Rams | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Boise State Broncos vs Colorado State Rams | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401860926
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401860926
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401860926/index.m3u8?st=fNsTJwSff3jwko8Wq7N-ew&e=1795931377
+
+#EXTINF:-1 tvg-chno="11" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Kansas Jayhawks vs Oklahoma State Cowboys | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Kansas Jayhawks vs Oklahoma State Cowboys | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401856877
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401856877
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401856877/index.m3u8?st=RUYWkYJ_3uYnVVZECBF7sQ&e=1795931378
+
+#EXTINF:-1 tvg-chno="12" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Nevada Wolf Pack vs UNLV Rebels | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Nevada Wolf Pack vs UNLV Rebels | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401864548
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401864548
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401864548/index.m3u8?st=usgIPoEHwKQQ5GUxIO9RmA&e=1795931383
+
+#EXTINF:-1 tvg-chno="13" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Oregon State Beavers vs Fresno State Bulldogs | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Oregon State Beavers vs Fresno State Bulldogs | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401860927
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401860927
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401860927/index.m3u8?st=ZM2WWUtWM-vl0WKY8edGIw&e=1795931385
+
+#EXTINF:-1 tvg-chno="14" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Pittsburgh Panthers vs California Golden Bears | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Pittsburgh Panthers vs California Golden Bears | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401858315
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401858315
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401858315/index.m3u8?st=ilAtPOq2cNGYeCSyzH8jOQ&e=1795931382
+
+#EXTINF:-1 tvg-chno="15" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Purdue Boilermakers vs Indiana Hoosiers | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Purdue Boilermakers vs Indiana Hoosiers | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401858538
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401858538
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401858538/index.m3u8?st=M6yYjkNbt3df-RSj1KnYFw&e=1795931380
+
+#EXTINF:-1 tvg-chno="16" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Sacramento State Hornets vs Hawai'i Rainbow Warriors | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Sacramento State Hornets vs Hawai'i Rainbow Warriors | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401864547
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401864547
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401864547/index.m3u8?st=uGCGGCWwp8om46N9vUR3qg&e=1795931386
+
+#EXTINF:-1 tvg-chno="17" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] San Diego State Aztecs vs Washington State Cougars | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] San Diego State Aztecs vs Washington State Cougars | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401860929
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401860929
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401860929/index.m3u8?st=q7M6MEg8sM4H2VwSf6tHwA&e=1795931379
+
+#EXTINF:-1 tvg-chno="18" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Tennessee Volunteers vs Vanderbilt Commodores | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Tennessee Volunteers vs Vanderbilt Commodores | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401856765
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401856765
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401856765/index.m3u8?st=OI-UXxze24PQ1rt3ZdJQ5Q&e=1795931379
+
+#EXTINF:-1 tvg-chno="19" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Texas State Bobcats vs Utah State Aggies | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Texas State Bobcats vs Utah State Aggies | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401860928
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401860928
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401860928/index.m3u8?st=oZSi1aQrpgKR3pZEkoEebA&e=1795931384
+
+#EXTINF:-1 tvg-chno="20" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Washington Huskies vs Oregon Ducks | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Washington Huskies vs Oregon Ducks | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401858541
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401858541
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401858541/index.m3u8?st=AOYA-fKFCMOr0xZi-wNvfQ&e=1795931381
+
+#EXTINF:-1 tvg-chno="21" tvg-id="Live.Event.us" tvg-name="[CHI_1] La Serena vs Colo Colo | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CHI_1] La Serena vs Colo Colo | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401850706
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401850706
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401850706/index.m3u8?st=hLAbEx6bRVOo69ELOTT2Fw&e=1795931419
+
+#EXTINF:-1 tvg-chno="22" tvg-id="Live.Event.us" tvg-name="[COL_1] Atlético Nacional vs Independiente Santa Fe | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[COL_1] Atlético Nacional vs Independiente Santa Fe | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401936045
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401936045
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401936045/index.m3u8?st=_7UZ9eVuNq89ctiLgra0IA&e=1795931421
+
+#EXTINF:-1 tvg-chno="23" tvg-id="Live.Event.us" tvg-name="[CRC_1] Alajuelense vs AD San Carlos | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CRC_1] Alajuelense vs AD San Carlos | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401876815
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401876815
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401876815/index.m3u8?st=hf-1ibQGPy3Spk93mAp0ow&e=1795931423
+
+#EXTINF:-1 tvg-chno="24" tvg-id="Live.Event.us" tvg-name="[CRC_1] Inter de San Carlos vs Saprissa | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CRC_1] Inter de San Carlos vs Saprissa | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401876886
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401876886
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401876886/index.m3u8?st=vD72GNE7ezMIBLIx_2DZCQ&e=1795931424
+
+#EXTINF:-1 tvg-chno="25" tvg-id="Live.Event.us" tvg-name="[CRC_1] Puntarenas FC vs Sporting San José | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CRC_1] Puntarenas FC vs Sporting San José | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401876812
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401876812
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401876812/index.m3u8?st=0JeLMS0N16oMstkwMlB4SQ&e=1795931424
+
+#EXTINF:-1 tvg-chno="26" tvg-id="Live.Event.us" tvg-name="[CRC_1] Pérez Zeledón vs Cartaginés | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[CRC_1] Pérez Zeledón vs Cartaginés | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401876814
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401876814
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401876814/index.m3u8?st=YnytOpuAvkPFDIjr8NLgHA&e=1795931423
+
+#EXTINF:-1 tvg-chno="27" tvg-id="Live.Event.us" tvg-name="[ESP_2] Ceuta vs Granada | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[ESP_2] Ceuta vs Granada | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401883103
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401883103
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401883103/index.m3u8?st=HIwrLMqbeRm_NcD6F7NP6g&e=1795931432
+
+#EXTINF:-1 tvg-chno="28" tvg-id="Live.Event.us" tvg-name="[GER_2] Arminia Bielefeld vs SpVgg Greuther Fürth | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[GER_2] Arminia Bielefeld vs SpVgg Greuther Fürth | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401885040
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401885040
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401885040/index.m3u8?st=gulchDNehQqAg2oVg9F1Qw&e=1795931429
+
+#EXTINF:-1 tvg-chno="29" tvg-id="Live.Event.us" tvg-name="[GER_2] Energie Cottbus vs 1. FC Magdeburg | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[GER_2] Energie Cottbus vs 1. FC Magdeburg | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401885042
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401885042
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401885042/index.m3u8?st=7YWOgBxA9ztK-gQwc-rSMw&e=1795931429
+
+#EXTINF:-1 tvg-chno="30" tvg-id="Live.Event.us" tvg-name="[GER_2] VfL Wolfsburg vs TSV Eintracht Braunschweig | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[GER_2] VfL Wolfsburg vs TSV Eintracht Braunschweig | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401885041
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401885041
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401885041/index.m3u8?st=cstF4VpGAnsQxIQ8QZoUrw&e=1795931430
+
+#EXTINF:-1 tvg-chno="31" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Osasuna vs Valencia | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Osasuna vs Valencia | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401882787
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401882787
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401882787/index.m3u8?st=cWn0wdb3toyx9bSMvZC8Zw&e=1795931430
+
+#EXTINF:-1 tvg-chno="32" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Marseille vs AJ Auxerre | English (STGATE)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Marseille vs AJ Auxerre | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401876393
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401876393
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401876393/index.m3u8?st=dmqxs5NTk7KIxEqSvEJiiw&e=1795931434
+
+#EXTINF:-1 tvg-chno="33" tvg-id="Live.Event.us" tvg-name="[MEX_1] Monterrey vs América | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[MEX_1] Monterrey vs América | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401931996
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401931996
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401931996/index.m3u8?st=N1GnhaAjqhwUVxIjpbmRPQ&e=1795931425
+
+#EXTINF:-1 tvg-chno="34" tvg-id="Live.Event.us" tvg-name="[MEX_1] Toluca vs Atlas | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[MEX_1] Toluca vs Atlas | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401931997
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401931997
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401931997/index.m3u8?st=vCnqyDZaEdYN80Wn4e4ptA&e=1795931422
+
+#EXTINF:-1 tvg-chno="35" tvg-id="Soccer.Dummy.us" tvg-name="[MLS] FC Dallas vs Portland Timbers | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Live Events",[MLS] FC Dallas vs Portland Timbers | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401933721
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401933721
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401933721/index.m3u8?st=15ZNNx0_5VSJIl6MZ4QYxQ&e=1795931426
+
+#EXTINF:-1 tvg-chno="36" tvg-id="Soccer.Dummy.us" tvg-name="[MLS] Nashville SC vs FC Cincinnati | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Live Events",[MLS] Nashville SC vs FC Cincinnati | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401933722
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401933722
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401933722/index.m3u8?st=lMzxCH7vLZ7VyhmwEjy5tQ&e=1795931419
+
+#EXTINF:-1 tvg-chno="37" tvg-id="Soccer.Dummy.us" tvg-name="[MLS] St. Louis CITY SC vs LAFC | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/19.png" group-title="Live Events",[MLS] St. Louis CITY SC vs LAFC | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401933726
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401933726
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401933726/index.m3u8?st=c3pdpVyhjdDqOez1PiNkeg&e=1795931425
+
+#EXTINF:-1 tvg-chno="38" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Brooklyn Nets vs Charlotte Hornets | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Brooklyn Nets vs Charlotte Hornets | English (STGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910047
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401910047
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://edge.candyshop.st/live3/tv401910047/index.m3u8?st=NA_NoBTINeNrjb_qIb8HPg&e=1795912385
+https://edge1.candyshop.st/live3/tv401910047/index.m3u8?st=xwPOqO_Ri5mSA-X2g8ll7w&e=1795931387
 
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Indiana Pacers vs Chicago Bulls | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Indiana Pacers vs Chicago Bulls | English (STGATE)
+#EXTINF:-1 tvg-chno="39" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Indiana Pacers vs Chicago Bulls | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Indiana Pacers vs Chicago Bulls | English (STGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910048
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401910048
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://edge.candyshop.st/live3/tv401910048/index.m3u8?st=PHPE-Wnxo3uTMiWQasVM0A&e=1795912385
+https://candyshop.st/live3/tv401910048/index.m3u8?st=XzppbEDas1RQhJTbr8bQyA&e=1795931388
 
-#EXTINF:-1 tvg-chno="3" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Oklahoma City Thunder vs Milwaukee Bucks | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Oklahoma City Thunder vs Milwaukee Bucks | English (STGATE)
+#EXTINF:-1 tvg-chno="40" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Oklahoma City Thunder vs Milwaukee Bucks | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Oklahoma City Thunder vs Milwaukee Bucks | English (STGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910049
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401910049
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://edge.candyshop.st/live3/tv401910049/index.m3u8?st=PLE0TkNIHPlW_oUHUFKthw&e=1795912386
+https://edge.candyshop.st/live3/tv401910049/index.m3u8?st=bqPBYBNlMLJC5mNT02uf1w&e=1795931388
 
-#EXTINF:-1 tvg-chno="4" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Washington Wizards | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Orlando Magic vs Washington Wizards | English (STGATE)
+#EXTINF:-1 tvg-chno="41" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Orlando Magic vs Washington Wizards | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Orlando Magic vs Washington Wizards | English (STGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910046
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401910046
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://candyshop.st/live3/tv401910046/index.m3u8?st=-rl5j55I-_hbFs8EnyQoVg&e=1795912384
+https://edge1.candyshop.st/live3/tv401910046/index.m3u8?st=6Cup5s7PDEpYCHtN8oAdbw&e=1795931386
 
-#EXTINF:-1 tvg-chno="5" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Houston Rockets | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Philadelphia 76ers vs Houston Rockets | English (STGATE)
+#EXTINF:-1 tvg-chno="42" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Philadelphia 76ers vs Houston Rockets | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Philadelphia 76ers vs Houston Rockets | English (STGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401910050
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401910050
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://candyshop.st/live3/tv401910050/index.m3u8?st=L4tlS0YHVGkXqWCJ0d-L-g&e=1795912387
+https://edge1.candyshop.st/live3/tv401910050/index.m3u8?st=uZOnShsXxKXDPKrf1jR2QQ&e=1795931389
+
+#EXTINF:-1 tvg-chno="43" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Anaheim Ducks vs Los Angeles Kings | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Anaheim Ducks vs Los Angeles Kings | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892821
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892821
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401892821/index.m3u8?st=KVyQDPhBvfDJ--2gwzmb1w&e=1795931396
+
+#EXTINF:-1 tvg-chno="44" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Calgary Flames vs New York Rangers | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Calgary Flames vs New York Rangers | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892814
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892814
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401892814/index.m3u8?st=m4OyqK_LAyBXJ7Uv49_B9Q&e=1795931392
+
+#EXTINF:-1 tvg-chno="45" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Edmonton Oilers vs Seattle Kraken | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Edmonton Oilers vs Seattle Kraken | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892822
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892822
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401892822/index.m3u8?st=qvnk0oRonuADiRJkrL6VUw&e=1795931397
+
+#EXTINF:-1 tvg-chno="46" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Nashville Predators vs Detroit Red Wings | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Nashville Predators vs Detroit Red Wings | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892812
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892812
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401892812/index.m3u8?st=ruivYttHXM7MWxx4sKcM-A&e=1795931390
+
+#EXTINF:-1 tvg-chno="47" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] New York Islanders vs Philadelphia Flyers | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] New York Islanders vs Philadelphia Flyers | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892818
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892818
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401892818/index.m3u8?st=U7N-1xihKilwNqyoMzwUuw&e=1795931394
+
+#EXTINF:-1 tvg-chno="48" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Ottawa Senators vs Carolina Hurricanes | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Ottawa Senators vs Carolina Hurricanes | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892816
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892816
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401892816/index.m3u8?st=o98G0MDyxJHnxD3uBUx9mQ&e=1795931393
+
+#EXTINF:-1 tvg-chno="49" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] San Jose Sharks vs Colorado Avalanche | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] San Jose Sharks vs Colorado Avalanche | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892820
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892820
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401892820/index.m3u8?st=4iWi_fVg7yyA1deG3EXzSg&e=1795931396
+
+#EXTINF:-1 tvg-chno="50" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Tampa Bay Lightning vs Florida Panthers | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Tampa Bay Lightning vs Florida Panthers | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892811
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892811
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401892811/index.m3u8?st=JojMtJKRTeJffSVPyYLWXg&e=1795931390
+
+#EXTINF:-1 tvg-chno="51" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Toronto Maple Leafs vs Pittsburgh Penguins | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Toronto Maple Leafs vs Pittsburgh Penguins | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892815
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892815
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401892815/index.m3u8?st=ZNTKmUtRzG9NHx7UPQYFnQ&e=1795931392
+
+#EXTINF:-1 tvg-chno="52" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Utah Mammoth vs Dallas Stars | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Utah Mammoth vs Dallas Stars | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892819
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892819
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401892819/index.m3u8?st=u_sNEFQ-8rIpPUnUQvC_0Q&e=1795931395
+
+#EXTINF:-1 tvg-chno="53" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Washington Capitals vs St. Louis Blues | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Washington Capitals vs St. Louis Blues | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892817
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892817
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401892817/index.m3u8?st=MeaaxejNYtCLC05MInc5QA&e=1795931394
+
+#EXTINF:-1 tvg-chno="54" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Winnipeg Jets vs New Jersey Devils | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Winnipeg Jets vs New Jersey Devils | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401892813
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401892813
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401892813/index.m3u8?st=q-Ihq0XvC1e8aho_5-vfkg&e=1795931391
+
+#EXTINF:-1 tvg-chno="55" tvg-id="Live.Event.us" tvg-name="[PAR_1] Deportivo Recoleta vs Sportivo Trinidense | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[PAR_1] Deportivo Recoleta vs Sportivo Trinidense | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401888558
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401888558
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401888558/index.m3u8?st=zrbnX7APoL8rM1o6_a1pXw&e=1795931418
+
+#EXTINF:-1 tvg-chno="56" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] AFC Bournemouth vs Fulham | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] AFC Bournemouth vs Fulham | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401879228
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401879228
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401879228/index.m3u8?st=tekSPtNOcbLsx4IERzzQhA&e=1795931436
+
+#EXTINF:-1 tvg-chno="57" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Hull City vs Crystal Palace | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Hull City vs Crystal Palace | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401879230
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401879230
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401879230/index.m3u8?st=e6yFgzP6zZKreIuYyIy0tA&e=1795931435
+
+#EXTINF:-1 tvg-chno="58" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Liverpool vs Everton | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Liverpool vs Everton | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401879229
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401879229
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401879229/index.m3u8?st=FytqYHBrPJj6NKuGpsuOnw&e=1795931428
+
+#EXTINF:-1 tvg-chno="59" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Newcastle United vs Brighton & Hove Albion | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Newcastle United vs Brighton & Hove Albion | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401879231
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401879231
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401879231/index.m3u8?st=xza9OL4-Njm3xqo4NyHsBw&e=1795931435
+
+#EXTINF:-1 tvg-chno="60" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Tottenham Hotspur vs Sunderland | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Tottenham Hotspur vs Sunderland | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401879224
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401879224
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401879224/index.m3u8?st=p-7XSr6jGfQgxks7X3pZDg&e=1795931436
+
+#EXTINF:-1 tvg-chno="61" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Udinese | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Fiorentina vs Udinese | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401875031
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401875031
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401875031/index.m3u8?st=EoYXV2PnXUPA_P3CgcOOdA&e=1795931427
+
+#EXTINF:-1 tvg-chno="62" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Napoli vs Sassuolo | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Napoli vs Sassuolo | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401874992
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401874992
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401874992/index.m3u8?st=BX1oGJxsclDxuelYF8ussg&e=1795931434
+
+#EXTINF:-1 tvg-chno="63" tvg-id="Live.Event.us" tvg-name="[TUR_1] Istanbul Basaksehir vs Eyupspor | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[TUR_1] Istanbul Basaksehir vs Eyupspor | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401888242
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401888242
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://candyshop.st/live3/tv401888242/index.m3u8?st=BVsx2G-omKgrWJm8CJyxNw&e=1795931431
+
+#EXTINF:-1 tvg-chno="64" tvg-id="Live.Event.us" tvg-name="[TUR_1] Kocaelispor vs Çorum FK | English (STGATE)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[TUR_1] Kocaelispor vs Çorum FK | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401888367
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401888367
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge1.candyshop.st/live3/tv401888367/index.m3u8?st=Sh-jrO7nOHV1Tnw2c9Q6_w&e=1795931427
