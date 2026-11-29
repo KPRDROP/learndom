@@ -3,19 +3,29 @@
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/udi/index.m3u8?token=cf653a6a73074b02e86af2478640e142b198bfa6-94da0d3679d3efffd31dc11455c85a2e-1795953928-1795952728&remote=no_check_ip
-#EXTINF:-1 tvg-chno="2" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)
+https://tf.futbol-tv.online/udi/index.m3u8?token=062b6d76aa1fb49c25ec811f20bc42c9bb06193a-0b59274a78bb6cbcdd5333fcea8d4662-1795954839-1795953639&remote=no_check_ip
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Everton vs Liverpool | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Everton vs Liverpool | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/Kabayel-Hysa/index.m3u8?token=9c4cc84971bf88e708210d0ef727a4a6fccfeb83-887a6f429d35cefbd10ef7009e3278f5-1795953928-1795952728&remote=no_check_ip
-#EXTINF:-1 tvg-chno="3" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)
+https://test.futbol-tv.online/eve/index.m3u8?token=dcbd7ee334a7338c751595b31c0cacee770c5154-e290c9c38266f6320371b31e08550dc7-1795954839-1795953639&remote=no_check_ip
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Everton vs Liverpool | Stream 2 (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Everton vs Liverpool | Stream 2 (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/f1/index.m3u8?token=f0a03c3be93f6e3cd70247035e3fa98966380d91-0247eb02ad3db3ddacbd52c22fd66a95-1795953928-1795952728&remote=no_check_ip
-#EXTINF:-1 tvg-chno="4" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)
+https://test.futbol-tv.online/liv/index.m3u8?token=5f08a022c0ba448e2c3cc0323b5f9b9f7dcaaa69-8cffdc0903a80c5b3f9b3726de6b71c2-1795954839-1795953639&remote=no_check_ip
+#EXTINF:-1 tvg-chno="4" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/4k/index.m3u8?token=13809234fcccd2fda5d958573253c5ed78814904-0be70492a309fbc98039b7a763d5bfda-1795953928-1795952728&remote=no_check_ip
+https://tf.futbol-tv.online/Kabayel-Hysa/index.m3u8?token=5e41f5ad5c590233800a5f6b9202680b70b2a19d-aeadd92ce5a674de2e0d8c72e7208d0c-1795954839-1795953639&remote=no_check_ip
+#EXTINF:-1 tvg-chno="5" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://test.futbol-tv.online/f1/index.m3u8?token=36d7b0d9166944f5022c467967e89fd909da79de-d024627fd120ce428f1279330c978eee-1795954839-1795953639&remote=no_check_ip
+#EXTINF:-1 tvg-chno="6" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://test.futbol-tv.online/4k/index.m3u8?token=f6cd89166ec86bb5300bcec09cb45dfc8e6f7432-b4d6b234a1f5f200271ddfb13a482e8d-1795954839-1795953639&remote=no_check_ip
