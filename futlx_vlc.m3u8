@@ -3,34 +3,64 @@
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/udi/index.m3u8?token=de2e4df50f37643e5df887caeb4d3c9627036db4-408bd7f8619ca5f32032bbced801b79e-1795959327-1795958127&remote=no_check_ip
+https://tf.futbol-tv.online/udi/index.m3u8?token=0a97c9796c78f9399b76cbc9292d9752aa3b4f27-e839be8e045fbcc8dbd0215a5ae181bb-1795960228-1795959028&remote=no_check_ip
 #EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Everton vs Liverpool | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Everton vs Liverpool | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/eve/index.m3u8?token=fe950abf974b3b542d02d06f7b0631065ffd54ea-fc3b39c6e74a55753b51c23c908cb67f-1795959327-1795958127&remote=no_check_ip
+https://test.futbol-tv.online/eve/index.m3u8?token=c898ca959096e64992a8dec680a4ad11f7d8a0a8-1f892001ab704b478a206a72ff087ab2-1795960228-1795959028&remote=no_check_ip
 #EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Everton vs Liverpool | Stream 2 (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Everton vs Liverpool | Stream 2 (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/liv/index.m3u8?token=65e050af3a70fb0f97ac83e5952d8a487673c333-eb814ba5ecf4bd9d665bbe15a6f379b3-1795959327-1795958127&remote=no_check_ip
+https://test.futbol-tv.online/liv/index.m3u8?token=bae919c2565f86745a85b45eb3104c68e713425a-1ad98cff32cbe1a2bc5737d2c18af6b2-1795960228-1795959028&remote=no_check_ip
 #EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Valencia vs Osasuna | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Valencia vs Osasuna | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/val/index.m3u8?token=7cee4807585696d53a827dae07317e0ac03f0ba3-eac3b33c27fef1d1a319ee83d9b4c7b5-1795959327-1795958127&remote=no_check_ip
-#EXTINF:-1 tvg-chno="5" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)
+https://tf.futbol-tv.online/val/index.m3u8?token=20aec4cf8e2daa60d6cd2fbbc81cf02129e60c62-ff8210558b17ef69a5f45c759a856c97-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Sassuolo vs SSC Napoli | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Sassuolo vs SSC Napoli | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/Kabayel-Hysa/index.m3u8?token=e22997e044b95053b786f3d2abf30aa24b39834d-750b97cf3504df235b82daf2f89b1f46-1795959327-1795958127&remote=no_check_ip
-#EXTINF:-1 tvg-chno="6" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)
+https://tf.futbol-tv.online/nap/index.m3u8?token=965a106f6eee85a51fc51b1753bfaf16fab962c9-5477716df1cf8d682f5ae8b0c5b3af7d-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Auxerre vs Marseille | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Auxerre vs Marseille | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/f1/index.m3u8?token=e4711e0182799d4ea2d72586f7a8199bfa049ac0-e3fcf98aac4a363d1e2787347e2b87b0-1795959327-1795958127&remote=no_check_ip
-#EXTINF:-1 tvg-chno="7" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)
+https://tf.futbol-tv.online/mars/index.m3u8?token=aa49923256dd55f7f553b8c0f75295469add304c-3acf9e73f610eb84e6b2d8251eb601e4-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Brighton vs Newcastle | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Brighton vs Newcastle | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/4k/index.m3u8?token=762e641710a6a756d24417c453dd352a0c7ccf37-d53feb71ec7aec974030486d3ed4af0c-1795959327-1795958127&remote=no_check_ip
+https://test.futbol-tv.online/brig/index.m3u8?token=ed5235a88f8f9b05983cdf7da45fbf19036a4d74-3734258aa483e07729b57b2306453907-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Crystal Palace vs Hull City | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Crystal Palace vs Hull City | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://test.futbol-tv.online/crys/index.m3u8?token=c9ac6240ee7da467da5a9a6e57122a607547e9f5-7656dc5ef537538fffebbb3e7749d157-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Fulham vs Bournemouth | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Fulham vs Bournemouth | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://test.futbol-tv.online/ful/index.m3u8?token=b10cbeabe22b3d16d0429ce03fefbb74a6aa4a96-8fe62378a1573c7525258dcee6f49760-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Sunderland vs Tottenham | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Sunderland vs Tottenham | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://test.futbol-tv.online/sun/index.m3u8?token=bef14610b940ed8c5c6b797079ce907ad1629ff5-09b16586d91dff1e10a6b9b9fa289e09-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="11" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Agit Kabayel vs Nelson Hysa | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tf.futbol-tv.online/Kabayel-Hysa/index.m3u8?token=37ec223de6032aa9fb8b0fc44951102219541e20-639ae47bc0541ce4b0cc9ffb62bdf561-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="12" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://test.futbol-tv.online/f1/index.m3u8?token=9edbd681c12e72d13770dcc36e80f11a4114fb8f-a37c35c13f8ee019c3c7cf1c9fa245c2-1795960228-1795959028&remote=no_check_ip
+#EXTINF:-1 tvg-chno="13" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Qualifying | Stream 2 (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://test.futbol-tv.online/4k/index.m3u8?token=dda8677696928ec86117926bbb6985a0b0e229fb-b9d9b208de44fab4985ba6360c50e1d8-1795960228-1795959028&remote=no_check_ip
