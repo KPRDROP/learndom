@@ -3,73 +3,78 @@
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/cag/index.m3u8?token=b4074a4b8ff47debdcb1ac3ad801fb241a677a22-a778afacee9a5ea459e2aff9f095692f-1796069126-1796067926&remote=no_check_ip
+https://afk.futbol-tv.online/cag/index.m3u8?token=2b2d8cd94661c04345b4d8b75e0df93559d4f3de-a2287c1888d3fcad3b4bac2b2bf546f9-1796070098-1796068898&remote=no_check_ip
 #EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Espanyol vs Getafe | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Espanyol vs Getafe | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/esp/index.m3u8?token=1bfb4934a2151f2fccf08eae2d6be3de2de277a9-97043703f730c86f4b8a77f0bd5f42e4-1796069127-1796067927&remote=no_check_ip
-#EXTINF:-1 tvg-chno="3" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Heat vs Cavaliers | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Heat vs Cavaliers | Main Feed (FUTLX)
+https://afk.futbol-tv.online/esp/index.m3u8?token=d7c7cd8bc5831f595d42665540f309e9fd13f28e-0f8ed65f0f862a7811831ffbef9679fd-1796070097-1796068897&remote=no_check_ip
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Portugal] SL Benfica vs FC Famalicão | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Liga Portugal] SL Benfica vs FC Famalicão | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/heats/index.m3u8?token=03feef3a7f93dfa0305feed0749c98cf710d1423-32e6d8f8c3612c1cc29747ba5cf079ae-1796069126-1796067926&remote=no_check_ip
-#EXTINF:-1 tvg-chno="4" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Celtics vs Spurs | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Celtics vs Spurs | Main Feed (FUTLX)
+https://afk.futbol-tv.online/ben/index.m3u8?token=4f35b945761611b5a1af28be9140b2eaa5556e1d-3da1b699b5ed046af0d27cd9260bcab1-1796070097-1796068897&remote=no_check_ip
+#EXTINF:-1 tvg-chno="4" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Heat vs Cavaliers | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Heat vs Cavaliers | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/celt/index.m3u8?token=685f3631d70bc706e62d251a026bd82fd06dec3d-98a75b286f5841af09c69c1a4e374062-1796069127-1796067927&remote=no_check_ip
-#EXTINF:-1 tvg-chno="5" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Lakers vs Grizzlies | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Lakers vs Grizzlies | Main Feed (FUTLX)
+https://test.futbol-tv.online/heats/index.m3u8?token=13f5faf1b7c625e8583f702a592b02b1f9fe478b-e00a80f72126fa57d1bcab13e1da879c-1796070098-1796068898&remote=no_check_ip
+#EXTINF:-1 tvg-chno="5" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Celtics vs Spurs | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Celtics vs Spurs | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/lak/index.m3u8?token=c5f18d161ebf6603125dd42e9cb42bff26ee49e4-a38feaab3e77be2cb1a3c7038e6d57e9-1796069127-1796067927&remote=no_check_ip
-#EXTINF:-1 tvg-chno="6" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Suns vs Jazz | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Suns vs Jazz | Main Feed (FUTLX)
+https://test.futbol-tv.online/celt/index.m3u8?token=2c2eef87944132f59c95674808601b64ed2bb057-7358568000072ce9bc65c922d9a4fb84-1796070098-1796068898&remote=no_check_ip
+#EXTINF:-1 tvg-chno="6" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Lakers vs Grizzlies | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Lakers vs Grizzlies | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/suns/index.m3u8?token=42e3ea1bb099d94054a4c5d7c7236f679dbb5019-857be3740a941376c6c19719f1239cbc-1796069127-1796067927&remote=no_check_ip
-#EXTINF:-1 tvg-chno="7" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pelicans vs Trail Blazers | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pelicans vs Trail Blazers | Main Feed (FUTLX)
+https://test.futbol-tv.online/lak/index.m3u8?token=6a42c17b840788952ba231a772f671b1a3685eff-0d25aafc042866778c7bc42090fc95a2-1796070098-1796068898&remote=no_check_ip
+#EXTINF:-1 tvg-chno="7" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Suns vs Jazz | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Suns vs Jazz | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/peli/index.m3u8?token=013034fd9042950da90bbf9b8eb6fb5409f4c0e6-3fe9c1b70e3a8a22f5a28f8e4a61c064-1796069128-1796067928&remote=no_check_ip
-#EXTINF:-1 tvg-chno="8" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Hawks vs Knicks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Hawks vs Knicks | Main Feed (FUTLX)
+https://test.futbol-tv.online/suns/index.m3u8?token=582024c6e86204af0d47bf2a085dc67e7ffd17d0-797d4b7abe6d0e1a962ba19e3752486d-1796070098-1796068898&remote=no_check_ip
+#EXTINF:-1 tvg-chno="8" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Pelicans vs Trail Blazers | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Pelicans vs Trail Blazers | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/haw/index.m3u8?token=04ff0ec430d0e9a9ddbf94d8ce4f2976b4aa8169-87001a38d0b1078ea730a1526e78a1d1-1796069128-1796067928&remote=no_check_ip
-#EXTINF:-1 tvg-chno="9" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Nuggets vs Raptors | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Nuggets vs Raptors | Main Feed (FUTLX)
+https://test.futbol-tv.online/peli/index.m3u8?token=b712a36437530d6e637e38cd2063fe44105e9231-5642cd881290a6c74cec7c1a8cf378e5-1796070098-1796068898&remote=no_check_ip
+#EXTINF:-1 tvg-chno="9" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Hawks vs Knicks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Hawks vs Knicks | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/nug/index.m3u8?token=f1f59e3ea78e3382f57e6efb95e88348f6f61bb3-5c441d491f3ce7c74ba50004db449566-1796069129-1796067929&remote=no_check_ip
-#EXTINF:-1 tvg-chno="10" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Magic vs Pistons | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Magic vs Pistons | Main Feed (FUTLX)
+https://test.futbol-tv.online/haw/index.m3u8?token=01568115ed9f3bc3520f6209b683780d8dccc053-20f15affe7da90ba38a61768cdb73338-1796070099-1796068899&remote=no_check_ip
+#EXTINF:-1 tvg-chno="10" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Nuggets vs Raptors | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Nuggets vs Raptors | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/mag/index.m3u8?token=f6041f12403773659cc292fb27f674568a1195cf-f1119676e6ad45aa3612a7df6c0d522e-1796069128-1796067928&remote=no_check_ip
-#EXTINF:-1 tvg-chno="11" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Clippers vs Warriors | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Clippers vs Warriors | Main Feed (FUTLX)
+https://test.futbol-tv.online/nug/index.m3u8?token=b0faf726dec5780a3a160666702a7cb1ead72088-2dc587c7f91e55371a955e37a84a200e-1796070098-1796068898&remote=no_check_ip
+#EXTINF:-1 tvg-chno="11" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Magic vs Pistons | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Magic vs Pistons | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/clip/index.m3u8?token=5d5eaf7ed9dc02c6581163c08b9be61159829c8c-1044584741ed2a4356a8237c4997ab6c-1796069128-1796067928&remote=no_check_ip
-#EXTINF:-1 tvg-chno="12" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Timberwolves vs Kings | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Timberwolves vs Kings | Main Feed (FUTLX)
+https://test.futbol-tv.online/mag/index.m3u8?token=5e57db817ed05c81d223d13289780be8ff6ad1e2-6a9aed502c6b66a9efbbd38224510c04-1796070097-1796068897&remote=no_check_ip
+#EXTINF:-1 tvg-chno="12" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Clippers vs Warriors | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Clippers vs Warriors | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://test.futbol-tv.online/timb/index.m3u8?token=4d5bf908a30692b9c79558678ad0e8d427ca1cff-7b4666a15d64b65ba2f8c1a0dc829360-1796069128-1796067928&remote=no_check_ip
-#EXTINF:-1 tvg-chno="13" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Race | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Race | Main Feed (FUTLX)
+https://test.futbol-tv.online/clip/index.m3u8?token=2f41e03ed623aec78b7cfa683890d927a03aaa11-eb0593cc6d79c394d3468fca0a8f60f5-1796070098-1796068898&remote=no_check_ip
+#EXTINF:-1 tvg-chno="13" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Timberwolves vs Kings | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Timberwolves vs Kings | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/f1/index.m3u8?token=ceca1d31c188842a9656d7ed0f9d0c460278ad38-73ab0bc6d64903010e38f7aca3214fb2-1796069128-1796067928&remote=no_check_ip
-#EXTINF:-1 tvg-chno="14" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Race | Stream 2 (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Race | Stream 2 (FUTLX)
+https://test.futbol-tv.online/timb/index.m3u8?token=b3a713adc963f218bcceb8c562a55e28d78a7097-e62dc956aa1fa19d91bed9bab78e5520-1796070099-1796068899&remote=no_check_ip
+#EXTINF:-1 tvg-chno="14" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Race | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Race | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/bckp/index.m3u8?token=9ee3acc0c910ed6a43a918eb852cf88c7bfe82de-3c45014721fb059b8d3e596e22924838-1796069128-1796067928&remote=no_check_ip
-#EXTINF:-1 tvg-chno="15" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE] WWE: Monday Night RAW | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[WWE] WWE: Monday Night RAW | Main Feed (FUTLX)
+https://afk.futbol-tv.online/f1/index.m3u8?token=13525d6465098289b6b752525641e5e453325d4f-0683d3970ac5947180017337e9a8a5cf-1796070099-1796068899&remote=no_check_ip
+#EXTINF:-1 tvg-chno="15" tvg-id="Racing.Dummy.us" tvg-name="[F1] Qatar Grand Prix - Race | Stream 2 (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] Qatar Grand Prix - Race | Stream 2 (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://afk.futbol-tv.online/bckp/index.m3u8?token=c329546af4753137c2788226622831a78f2d7897-c524414f986229d880bcb240bd7b7011-1796070099-1796068899&remote=no_check_ip
+#EXTINF:-1 tvg-chno="16" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE] WWE: Monday Night RAW | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[WWE] WWE: Monday Night RAW | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
