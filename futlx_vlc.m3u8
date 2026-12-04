@@ -3,39 +3,44 @@
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/gala/index.m3u8?token=233ddbdca822a7595b165a3f284c1b420811e0e8-239d43be1fcf388cc452ba8df005ba16-1796405727-1796404527&remote=no_check_ip
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Wizards vs Heat | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Wizards vs Heat | Main Feed (FUTLX)
+https://afk.futbol-tv.online/gala/index.m3u8?token=8826b3ad42125fc1ba923ec40ba411bcbcc59e24-71709d84e381b83f93e74777440afd88-1796406624-1796405424&remote=no_check_ip
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/wiz/index.m3u8?token=b9ad84ffee7d0408cde136969887a96c21eec28e-027e23ec264132e739a75650dd65ba5d-1796405727-1796404527&remote=no_check_ip
-#EXTINF:-1 tvg-chno="3" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Cavaliers vs Bulls | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Cavaliers vs Bulls | Main Feed (FUTLX)
+https://afk.futbol-tv.online/ansr/index.m3u8?token=48c11c1add1dee5cbaab0a32404c52bbae094ac9-e5267e28acd2f6e2b13a769205278f76-1796406625-1796405425&remote=no_check_ip
+#EXTINF:-1 tvg-chno="3" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Wizards vs Heat | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Wizards vs Heat | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/cav/index.m3u8?token=4b6c3deca2c5b9b2c48cc269ce2c3c857a46cd8c-b15bf8865a4a2eae4b2f80a181de26f5-1796405728-1796404528&remote=no_check_ip
-#EXTINF:-1 tvg-chno="4" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Jazz vs Blazers | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Jazz vs Blazers | Main Feed (FUTLX)
+https://tf.futbol-tv.online/wiz/index.m3u8?token=bedd2cd225b5b445110ee37e71dce105025c8bc3-d664f26feab97c0964ef71b555626f32-1796406624-1796405424&remote=no_check_ip
+#EXTINF:-1 tvg-chno="4" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Cavaliers vs Bulls | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Cavaliers vs Bulls | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/jaz/index.m3u8?token=eb2892323d1b2969e41cd8119617b8e71ed4b945-2f752ee19aaba73e9a73b3a8d44bb772-1796405728-1796404528&remote=no_check_ip
-#EXTINF:-1 tvg-chno="5" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)
+https://tf.futbol-tv.online/cav/index.m3u8?token=5f172bb71a310cb1fd9e2b9c8ce9dcd918365687-2ae13c0b14b62f839755e5ab24caa4a8-1796406624-1796405424&remote=no_check_ip
+#EXTINF:-1 tvg-chno="5" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Jazz vs Blazers | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Jazz vs Blazers | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/f1/index.m3u8?token=dd9caef16578c75fa6d08cb9a07adfffd161a556-adf07faf6f155f6abed10f065b608d6c-1796405728-1796404528&remote=no_check_ip
-#EXTINF:-1 tvg-chno="6" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)
+https://tf.futbol-tv.online/jaz/index.m3u8?token=e99d1ff0b867ba1a925293e30ec9d2a58936c39a-2a5564a6d5c94a9a15a668df9572bdfa-1796406625-1796405425&remote=no_check_ip
+#EXTINF:-1 tvg-chno="6" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/f1/index.m3u8?token=b4e9ee69612b971e9cdd56d5841e40ee85ba5afc-fa26952e1cc78dcb25365537f0f73aa2-1796405728-1796404528&remote=no_check_ip
-#EXTINF:-1 tvg-chno="7" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Chiefs @ Rams | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Chiefs @ Rams | Main Feed (FUTLX)
+https://afk.futbol-tv.online/f1/index.m3u8?token=e89222dbc30771abc65b897b45cc7a49da3e4d75-621b904a6060afbc828d55de5325615d-1796406625-1796405425&remote=no_check_ip
+#EXTINF:-1 tvg-chno="7" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/chiefs/index.m3u8?token=2ef4d8651ef50504981cfe1d7753b6205854709e-03c4ae22361fa0604df5f3eb17705b0a-1796405728-1796404528&remote=no_check_ip
-#EXTINF:-1 tvg-chno="8" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Senators | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Devils vs Senators | Main Feed (FUTLX)
+https://afk.futbol-tv.online/f1/index.m3u8?token=1b4cd63a658359009bfe423fd1a04f45b6bccda8-e1b447f1e599a3057feda6fcc7d29a5b-1796406625-1796405425&remote=no_check_ip
+#EXTINF:-1 tvg-chno="8" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Chiefs @ Rams | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Chiefs @ Rams | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://tf.futbol-tv.online/sen/index.m3u8?token=534ee38c1058159ac6fc1ef782743dd64a79b1f3-20ff8dc34ad06521a1411b89629ff603-1796405728-1796404528&remote=no_check_ip
+https://afk.futbol-tv.online/chiefs/index.m3u8?token=3c7f57011a1697e4ca9ccacdaa65d8050d220943-94a415fb6a05cef0b9fef2fbc4b4dc87-1796406625-1796405425&remote=no_check_ip
+#EXTINF:-1 tvg-chno="9" tvg-id="NHL.Hockey.Dummy.us" tvg-name="[NHL] Devils vs Senators | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nhl.png" group-title="Live Events",[NHL] Devils vs Senators | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://tf.futbol-tv.online/sen/index.m3u8?token=873588fb414624fc91a6d67ad0ed2301062a4b0e-7c3cd776213841ca3408e3d6abd79b78-1796406625-1796405425&remote=no_check_ip
