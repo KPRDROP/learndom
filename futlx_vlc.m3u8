@@ -1,71 +1,56 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Süper Lig] Galatasaray vs Rizespor | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Live Events",[Süper Lig] Galatasaray vs Rizespor | Main Feed (FUTLX)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Chelsea vs Liverpool | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Chelsea vs Liverpool | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/gala/index.m3u8?token=be2d7db6e983bfe185128e71ff16ea682419ddeb-75cf1ac394efc780ceae582d0ff1ccb4-1796462224-1796461024&remote=no_check_ip
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/2488.png" group-title="Live Events",[SPL] Al Nassr FC vs Al-Qadsiah | Main Feed (FUTLX)
+https://afk.futbol-tv.online/che/index.m3u8?token=0ad6aace160cc2d11b29bad8597595d6ec11aff9-2387d32f1be02c1415af5d1cc2a5999e-1796476829-1796475629&remote=no_check_ip
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Chelsea vs Liverpool | Feed 2 (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Chelsea vs Liverpool | Feed 2 (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/ansr/index.m3u8?token=460cac0b078a681774e2370e9edface9111aadcb-e59e98bdbbc971ea9714916a23cbb54c-1796462224-1796461024&remote=no_check_ip
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] FC Bayern vs Paderborn | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] FC Bayern vs Paderborn | Main Feed (FUTLX)
+https://afk.futbol-tv.online/liv/index.m3u8?token=614539de5c70b404b2ad2686e3305f2e63c69072-9ecee98283981e5638132d5d2532b306-1796476829-1796475629&remote=no_check_ip
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[EPL] Chelsea vs Liverpool | Performance View (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[EPL] Chelsea vs Liverpool | Performance View (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/bay/index.m3u8?token=784d0f611571277a6d3f53b03db31f7aad83f422-1211cc74c16db4f587b63f198fb79cab-1796462224-1796461024&remote=no_check_ip
-#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Toulouse vs PSG | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Toulouse vs PSG | Main Feed (FUTLX)
+https://afk.futbol-tv.online/perf/index.m3u8?token=50798b1038274267801f29c8a30b67159cb1eec1-6d031fa68ecd3641a55e63616d1e3ff4-1796476828-1796475628&remote=no_check_ip
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Laliga] Racing vs La Coruna | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[Laliga] Racing vs La Coruna | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/psg/index.m3u8?token=487906fc5d96809d6ff9910cb7be2bf4dd5b8392-98482756fe677772355dd545e29b1bad-1796462224-1796461024&remote=no_check_ip
-#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Seria A] Bologna vs Roma | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Seria A] Bologna vs Roma | Main Feed (FUTLX)
+https://gb.futbol-tv.online/racing/index.m3u8?token=67eab4367d75a0f86d48054fd0ab68482ba90061-50f9cbfde083138177e4404e9cf3f51e-1796476833-1796475633&remote=no_check_ip
+#EXTINF:-1 tvg-chno="5" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] 76ers vs Hawks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] 76ers vs Hawks | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/rom/index.m3u8?token=797ccb4cc8d51b8eaafe9bbb0973116459640374-34e69799913cc9f0a8d0e660c411c3fb-1796462224-1796461024&remote=no_check_ip
-#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[EFL Championship] Sheffield vs West Ham | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/24.png" group-title="Live Events",[EFL Championship] Sheffield vs West Ham | Main Feed (FUTLX)
+https://afk.futbol-tv.online/haw/index.m3u8?token=8dc4d54433a2e22e70e747ea537b79a6a3177af2-4a9588182d4fb7bd8b116fb5ee494909-1796476830-1796475630&remote=no_check_ip
+#EXTINF:-1 tvg-chno="6" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Mavericks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Mavericks | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gb.futbol-tv.online/whu/index.m3u8?token=f513154e6e9eef2bf447a038dcfa4fa19a956b8f-1e666482b01f84dc0f01c91146407ccd-1796462228-1796461028&remote=no_check_ip
-#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Laliga] Alaves vs Espanyol | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[Laliga] Alaves vs Espanyol | Main Feed (FUTLX)
+https://afk.futbol-tv.online/spurs/index.m3u8?token=3deb43a314e7c9b2cea19e5658b6273cc4de01eb-fce1badd28967f611af52a06cc2f55ef-1796476829-1796475629&remote=no_check_ip
+#EXTINF:-1 tvg-chno="7" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gb.futbol-tv.online/alav/index.m3u8?token=42e84b6e6f015e6fd2f111dd9a877a2c96aeff3c-9aac824ba7d78114718c0d7743f7fc55-1796462224-1796461024&remote=no_check_ip
-#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Liga Portugal] Sporting CP vs Maritimo | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Liga Portugal] Sporting CP vs Maritimo | Main Feed (FUTLX)
+https://afk.futbol-tv.online/f1/index.m3u8?token=2555674ce9a3172f0e182224bf13a8f36d0c3d7e-0c51526cd5d55a7736bd2dd19aef29f3-1796476830-1796475630&remote=no_check_ip
+#EXTINF:-1 tvg-chno="8" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gb.futbol-tv.online/spo/index.m3u8?token=af0980740f04556149ae8e85f8881c7e24879075-c2c94e4f34ed16c2d128f1c1b9fa78bd-1796462225-1796461025&remote=no_check_ip
-#EXTINF:-1 tvg-chno="9" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] 76ers vs Hawks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] 76ers vs Hawks | Main Feed (FUTLX)
+https://afk.futbol-tv.online/f1/index.m3u8?token=dc59a3ce207bf82de956ddbc9fbdff3ca21305eb-5bb8d036f3f43f4feff3e8bc84330bea-1796476830-1796475630&remote=no_check_ip
+#EXTINF:-1 tvg-chno="9" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 3 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 3 | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/haw/index.m3u8?token=2d048f06c4810bb26c77f2855be4ff30a0c1e64f-84f24920fa5e1c2563b8c6322b3856cf-1796462226-1796461026&remote=no_check_ip
-#EXTINF:-1 tvg-chno="10" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Mavericks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Mavericks | Main Feed (FUTLX)
+https://gb.futbol-tv.online/f1/index.m3u8?token=01090862d1edac7b0a424676ebbb296f1f04a27d-b31d76118e8bc8daf195276f6a96f779-1796476830-1796475630&remote=no_check_ip
+#EXTINF:-1 tvg-chno="10" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[College Football] Raiders @ Utes | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[College Football] Raiders @ Utes | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/spurs/index.m3u8?token=d24491ceed0bd7548d0ffc53929190c84e62d564-7bae685595718c3479c55c3d29c94396-1796462223-1796461023&remote=no_check_ip
-#EXTINF:-1 tvg-chno="11" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 1 | Main Feed (FUTLX)
+https://gb.futbol-tv.online/raid/index.m3u8?token=9b694850607538a2215846e1ced141bdd6f8581d-05bc022fcd28bbe822e26e7968f49dd8-1796476830-1796475630&remote=no_check_ip
+#EXTINF:-1 tvg-chno="11" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE] WWE: Smackdown | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[WWE] WWE: Smackdown | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/f1/index.m3u8?token=7eab6a36d231d4a49e2fb052c58e45c0ad01a70c-0ded237cc10b9c76f4bc1f24cf6985b9-1796462226-1796461026&remote=no_check_ip
-#EXTINF:-1 tvg-chno="12" tvg-id="Racing.Dummy.us" tvg-name="[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/06/F1-logo-500x281.png" group-title="Live Events",[F1] ABU DHABI - Practice 2 | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://afk.futbol-tv.online/f1/index.m3u8?token=991a9265ddbf97f2412131ea4b78e670b90d9a8d-5f7d5a72216a4a4f75d259268bc20b59-1796462226-1796461026&remote=no_check_ip
-#EXTINF:-1 tvg-chno="13" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[College Football] Raiders @ Utes | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[College Football] Raiders @ Utes | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gb.futbol-tv.online/raid/index.m3u8?token=34687b72bc18f93211c0119464da5527bd36fc11-443388d51e5bdc84406947c55c15099e-1796462226-1796461026&remote=no_check_ip
-#EXTINF:-1 tvg-chno="14" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[WWE] WWE: Smackdown | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[WWE] WWE: Smackdown | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gb.futbol-tv.online/wwe/index.m3u8?token=39992fc1875021088f348bf33fad7de024660bc1-687b3e4f5fb39b4632fe36638919f883-1796462226-1796461026&remote=no_check_ip
+https://gb.futbol-tv.online/wwe/index.m3u8?token=b4888e4ac365a26c04c74f72d16a66018585d7c9-72b90002fd52d977dbe6e3ba9fc92348-1796476828-1796475628&remote=no_check_ip
