@@ -1,11 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Cup] Boston Celtics vs Atlanta Hawks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Cup] Boston Celtics vs Atlanta Hawks | Main Feed (FUTLX)
+#EXTINF:-1 tvg-chno="1" tvg-id="Live.Event.us" tvg-name="[FIFA] Palmeiras vs Toluca | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[FIFA] Palmeiras vs Toluca | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://jk.futbolx.ryzn.pro/cel/index.m3u8?token=69cf17333b5ac8d2a23e44b4f74f733761ae0e2c-96d27a1b4a3c4d515036c9248018d789-1796835938-1796834738&remote=no_check_ip
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Cup] San Antonio Spurs vs Memphis Grizzlies | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Cup] San Antonio Spurs vs Memphis Grizzlies | Main Feed (FUTLX)
+https://gb.futbol-tv.online/pal/index.m3u8?token=b56dd24538ab62c73a5a93241148140637090a89-30824257680412ae3d43e5e2e63d5ae4-1796836827-1796835627&remote=135.119.78.130
+#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Cup] Boston Celtics vs Atlanta Hawks | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Cup] Boston Celtics vs Atlanta Hawks | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://jk.futbolx.ryzn.pro/spurs/index.m3u8?token=3355fa0a0ca1063bcde7fc99fb9e6a52c99ea094-c719985fd56d59ada43d7574cae68155-1796835939-1796834739&remote=no_check_ip
+https://jk.futbolx.ryzn.pro/cel/index.m3u8?token=881de3ecf87f8fac916f5b434caf5d84fbd15d91-caa533903577a3a776b4c9a18df95de1-1796836827-1796835627&remote=135.119.78.130
+#EXTINF:-1 tvg-chno="3" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA Cup] San Antonio Spurs vs Memphis Grizzlies | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA Cup] San Antonio Spurs vs Memphis Grizzlies | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://jk.futbolx.ryzn.pro/spurs/index.m3u8?token=4481a9f350f70fe7cb96fc262dc28ca50a1fafb4-b86cce628c9376e64870db7ebb968a74-1796836826-1796835626&remote=135.119.78.130
