@@ -3,12 +3,12 @@
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://jk.futbolx.ryzn.pro/spurs/index.m3u8?token=2ae14e63c7424c42ca2562b46202b814344dcc94-5889bbccd8933b79cc0658f6e3926981-1797051926-1797050726&remote=52.157.25.83
+https://jk.futbolx.ryzn.pro/spurs/index.m3u8?token=133507ea1496691d235eea921f66ede10917a970-4617008d6255c17788987dceeb44bff9-1797052829-1797051629&remote=52.148.156.178
 #EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Backup Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Backup Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://jk.futbolx.ryzn.pro/celtics/index.m3u8?token=5da118c8329e783358f242212541a4836ae2dc9d-90748b56e20b4692fb7365ff70671412-1797051927-1797050727&remote=52.157.25.83
+https://jk.futbolx.ryzn.pro/celtics/index.m3u8?token=0b52e15dac12cc083698dd6386154fe09c646db8-539addf3e9d349414f4a86de9741752a-1797052825-1797051625&remote=52.148.156.178
 #EXTINF:-1 tvg-chno="3" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Tyson Fury vs Anthony Joshua | Netflix FHD (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Tyson Fury vs Anthony Joshua | Netflix FHD (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
@@ -24,8 +24,3 @@ https://type.futx.fs.kg/hd/index.m3u8
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://type.futx.fs.kg/sd/index.m3u8
-#EXTINF:-1 tvg-chno="6" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Vikings @ Patriots | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Vikings @ Patriots | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gjjs.b-cdn.net/test/index.m3u8
