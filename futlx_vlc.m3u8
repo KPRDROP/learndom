@@ -1,26 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Main Feed (FUTLX)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Levante vs Alaves | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Levante vs Alaves | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://jk.futbolx.ryzn.pro/spurs/index.m3u8?token=4b03b571ff7619d6a7d5de4f95c28ed33945cb74-765bd2262c705a73f92cff3763d223d8-1797080731-1797079531&remote=128.24.160.242
-#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Backup Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Backup Feed (FUTLX)
+https://hej.futbolx.ryzn.pro/lev/index.m3u8?token=927dc8ca83481a99930863ac560bff1456f382de-660f4adb517b762a9153df431f3c1df1-1797081630-1797080430&remote=3.42.157.134
+#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://jk.futbolx.ryzn.pro/celtics/index.m3u8?token=42742e1f1ae916b3ffdc3007b7c79435093f8268-3472ada3499251b60fd3b6d7de8b6460-1797080730-1797079530&remote=128.24.160.242
-#EXTINF:-1 tvg-chno="3" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Tyson Fury vs Anthony Joshua | Netflix FHD (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Tyson Fury vs Anthony Joshua | Netflix FHD (FUTLX)
+https://jk.futbolx.ryzn.pro/spurs/index.m3u8?token=224a0c3a590114a339ccac07d7dfc4dd31972170-dd21e0a53a649d00055f7b0a11111ae1-1797081630-1797080430&remote=3.42.157.134
+#EXTINF:-1 tvg-chno="3" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Backup Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Backup Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://type.futx.fs.kg/fhd/index.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Tyson Fury vs Anthony Joshua | Netflix HD (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Tyson Fury vs Anthony Joshua | Netflix HD (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://type.futx.fs.kg/hd/index.m3u8
-#EXTINF:-1 tvg-chno="5" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Tyson Fury vs Anthony Joshua | Netflix SD (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Tyson Fury vs Anthony Joshua | Netflix SD (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://type.futx.fs.kg/sd/index.m3u8
+https://jk.futbolx.ryzn.pro/celtics/index.m3u8?token=4db64d199563614ef254bf1764f8c3add27c88d0-f46675c0732910bad602262b50951eda-1797081630-1797080430&remote=3.42.157.134
