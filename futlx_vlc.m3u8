@@ -1,100 +1,50 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Levante vs Alaves | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Levante vs Alaves | Main Feed (FUTLX)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Villarreal vs Rayo Vallecano | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Villarreal vs Rayo Vallecano | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/lev/index.m3u8?token=1f508a98ff7809bed7031dc3206603ffb1b57438-e2ecad240ba24a5379b8a9028e68f610-1797096925-1797095725&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Cagliari vs Venezia | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Cagliari vs Venezia | Main Feed (FUTLX)
+https://kj.futbolx.ryzn.pro/villa/index.m3u8?token=188c60a760f3dbf930d5f0006c08ecc4bdfacb17-e96bafb751c2de4be2c7d4dcc8afd456-1797097821-1797096621&remote=48.217.69.85
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Super Lig] Eyupspor vs Galatasaray | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Live Events",[Super Lig] Eyupspor vs Galatasaray | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/cag/index.m3u8?token=dd8f36654a8ae50b38647f1764750879d0405a7b-cd7450ec259d2c9a3433403ae461b8db-1797096925-1797095725&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Borussia Dortmund vs Augsburg | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] Borussia Dortmund vs Augsburg | Main Feed (FUTLX)
+https://hej.futbolx.ryzn.pro/gala/index.m3u8?token=74dbde3b8c89c68355a51fb5acd1454e8d4663b0-cbd3dea5b9f49e02ba78084cfdd7cf20-1797097822-1797096622&remote=48.217.69.85
+#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] PSG vs Paris | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] PSG vs Paris | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/dor/index.m3u8?token=358a897cf86b38907f06b0cd904b13ddaaa29c4f-6e4cdf9960a32cfc406829e449577380-1797096926-1797095726&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Koln vs RB Leipzig | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] Koln vs RB Leipzig | Main Feed (FUTLX)
+https://hej.futbolx.ryzn.pro/psg/index.m3u8?token=5eac887f8cf8be6efe1f130667cf433388509090-f47bb61ed8904267e87038919bc545e9-1797097821-1797096621&remote=48.217.69.85
+#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Lecce vs Sassuolo | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Lecce vs Sassuolo | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/koln/index.m3u8?token=afaff4aa617e7d37ec4fd44645c0691e2b2fe0ba-68ce674c877d083713d90391885e239d-1797096925-1797095725&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Paderborn vs Elversberg | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] Paderborn vs Elversberg | Main Feed (FUTLX)
+https://hej.futbolx.ryzn.pro/lec/index.m3u8?token=b733507211540a55b110c7c853751945f3f06e10-3a6a92560457fee24182375f5e1c7d84-1797097821-1797096621&remote=48.217.69.85
+#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[FIFA Intercontinental Cup] Palmeiras vs Sundowns | Main Feed (FUTLX)" tvg-logo="https://assets.football-logos.cc/logos/tournaments/700x700/fifa-intercontinental-cup--white.2f3d9a5d.png" group-title="Live Events",[FIFA Intercontinental Cup] Palmeiras vs Sundowns | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/pad/index.m3u8?token=09bad22de43963132595b4079fe3a15ea53f50a3-959f8981177fa00e024c667b82db7c73-1797096925-1797095725&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Stuttgart vs Union Berlin | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] Stuttgart vs Union Berlin | Main Feed (FUTLX)
+https://hej.futbolx.ryzn.pro/pal/index.m3u8?token=1c6f6c3235ecbe7103eba1601dbffba4be1238ff-89211ae22274ca11f9eaef0a77368387-1797097821-1797096621&remote=48.217.69.85
+#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Man City vs Chelsea | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Man City vs Chelsea | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/stut/index.m3u8?token=f8f2f85d533c13c437753de39ed74680b40263df-bf3a79ff3a52fcee9483aa9ac69190f8-1797096926-1797095726&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Fulham vs Brentford | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Fulham vs Brentford | Main Feed (FUTLX)
+https://jsksksk.b-cdn.net/mci/index.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Malaga vs Barcelona | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Malaga vs Barcelona | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/ful/index.m3u8?token=b9f58f5399c3addd61f64db12f615523ff78d103-e9e28cf469b569c39f39ad57ae0396a5-1797096927-1797095727&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Ipswich Town vs Newcastle | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Ipswich Town vs Newcastle | Main Feed (FUTLX)
+https://jsksksk.b-cdn.net/bar/index.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Monchengladbach vs Frankfurt | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] Monchengladbach vs Frankfurt | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/ips/index.m3u8?token=ba5719b1475291d3e5cffce587b01e5cbc2af822-8b4de91343c8efa2ad828ca1a0478fce-1797096927-1797095727&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Liverpool vs Leeds United | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Liverpool vs Leeds United | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://bald.futbolx.ryzn.pro/liv/index.m3u8?token=5e3d973995b2d51e3fc3c77bc043218b81d44520-ad2c13909c49e7a8e2a533a604c71f15-1797096926-1797095726&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[EFL] Sheffield United vs Burnley | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/85fh3s.png" group-title="Live Events",[EFL] Sheffield United vs Burnley | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/shef/index.m3u8?token=9e941829fd2e38911c2fdf60c36ec4b70185aca6-3227de1b3bb0acfd1b90fcdb365ac6dd-1797096926-1797095726&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="[EFL] West Ham vs Bristol City | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/85fh3s.png" group-title="Live Events",[EFL] West Ham vs Bristol City | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/whu/index.m3u8?token=24d0a0bbd734d533bad76a2572bf365cb9da31f4-72b7ba8d78ba7b17fcb3329407105eca-1797096927-1797095727&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="[EFL] Wolves vs Millwall | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/85fh3s.png" group-title="Live Events",[EFL] Wolves vs Millwall | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/wolv/index.m3u8?token=6d9b88eeba81c65c5abbdfbc8bd8fe3d6afebe81-fb52a6aeff23552a9e27d0a390e4dc30-1797096926-1797095726&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="[EFL] Cardiff City vs Southampton | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/85fh3s.png" group-title="Live Events",[EFL] Cardiff City vs Southampton | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/card/index.m3u8?token=902be0ad34f40d3f6b266c50880db8476f2c3548-72be52ab32e06c6338a93b16c891961b-1797096926-1797095726&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Villarreal vs Rayo Vallecano | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Villarreal vs Rayo Vallecano | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/villa/index.m3u8?token=78a591d5c204bb1f9b6405fdd695a27614ba01f3-84a036bbb6f952b0e6c1df034af4a94f-1797096924-1797095724&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="[Super Lig] Eyupspor vs Galatasaray | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Live Events",[Super Lig] Eyupspor vs Galatasaray | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/gala/index.m3u8?token=8090cb039abc966125239d6b5853d8701ae40c6a-6413864c360248942222820e0c38aaf7-1797096926-1797095726&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="16" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] PSG vs Paris | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] PSG vs Paris | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/psg/index.m3u8?token=00096c84cce5ab1bc182bfff8686dc4ef4e6ea91-474213dcd0983683fb339f34ca0c11cb-1797096927-1797095727&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="17" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Lecce vs Sassuolo | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Lecce vs Sassuolo | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/lec/index.m3u8?token=4192f14ebef9506732222a7313b78f390ea1dce3-9644db00f056a8f1550e33e6e2eeb88e-1797096927-1797095727&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="18" tvg-id="Soccer.Dummy.us" tvg-name="[FIFA Intercontinental Cup] Palmeiras vs Sundowns | Main Feed (FUTLX)" tvg-logo="https://assets.football-logos.cc/logos/tournaments/700x700/fifa-intercontinental-cup--white.2f3d9a5d.png" group-title="Live Events",[FIFA Intercontinental Cup] Palmeiras vs Sundowns | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/pal/index.m3u8?token=be2ba5f4a1cc903014ef055d9ff07351d1bf25ba-45e7416e6c0e3e0704ccaa1943f6ef48-1797096925-1797095725&remote=52.160.224.117
-#EXTINF:-1 tvg-chno="19" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Main Feed (FUTLX)
+https://hej.futbolx.ryzn.pro/frank/index.m3u8?token=469adf5821a987cc4c949b48d11651289baa8c21-28ce918b681c43936c7ed2ff168c216b-1797097821-1797096621&remote=48.217.69.85
+#EXTINF:-1 tvg-chno="9" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://jk.futbolx.ryzn.pro/spurs/index.m3u8
-#EXTINF:-1 tvg-chno="20" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Backup Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Backup Feed (FUTLX)
+#EXTINF:-1 tvg-chno="10" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Backup Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Backup Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
