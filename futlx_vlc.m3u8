@@ -1,101 +1,26 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Villarreal vs Rayo Vallecano | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Villarreal vs Rayo Vallecano | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/villa/index.m3u8?token=fe06c9eb6b121c1c0f9025f1b9b3e269027f3b7a-f1274162e99fd005a59e29b03cc123ab-1797136527-1797135327&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[Super Lig] Eyupspor vs Galatasaray | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/18.png" group-title="Live Events",[Super Lig] Eyupspor vs Galatasaray | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/gala/index.m3u8?token=2924662d6840b67dfbdc8efb7fe250944790607b-75544c379a7d05e36082a304dfa7b00a-1797136526-1797135326&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="3" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] PSG vs Paris | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] PSG vs Paris | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/psg/index.m3u8?token=a3e6b909c8d77f598d2f257f735f62b6b0f97d94-927b2405dae42602ddd854a2bb870065-1797136526-1797135326&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="4" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Lecce vs Sassuolo | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Lecce vs Sassuolo | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/lec/index.m3u8?token=018e86d2908a8424dd72755d0e78112df359bed9-6bee9ee623c31fd1cbe91353462aa33a-1797136527-1797135327&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="5" tvg-id="Soccer.Dummy.us" tvg-name="[FIFA Intercontinental Cup] Palmeiras vs Sundowns | Main Feed (FUTLX)" tvg-logo="https://assets.football-logos.cc/logos/tournaments/700x700/fifa-intercontinental-cup--white.2f3d9a5d.png" group-title="Live Events",[FIFA Intercontinental Cup] Palmeiras vs Sundowns | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/pal/index.m3u8?token=472aebb938c71cc4a63050ef2cf20a6b33a7f547-2244c73363365623b4703a99a95add2d-1797136526-1797135326&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="6" tvg-id="Soccer.Dummy.us" tvg-name="[Premier League] Man City vs Chelsea | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/23.png" group-title="Live Events",[Premier League] Man City vs Chelsea | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://bald.futbolx.ryzn.pro/mci/index.m3u8?token=f0e48f8c99eea218d18109266aa4e40ad2041856-4f1beca7300bb7f66bea7d03f642800d-1797136526-1797135326&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="7" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Malaga vs Barcelona | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Malaga vs Barcelona | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://bald.futbolx.ryzn.pro/bar/index.m3u8?token=7d76707d349d9d9df54226cef0b3d209e19db3dd-f4b13999da923b40e4a3a5a2ece2340e-1797136528-1797135328&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="8" tvg-id="Soccer.Dummy.us" tvg-name="[Bundesliga] Monchengladbach vs Frankfurt | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/10.png" group-title="Live Events",[Bundesliga] Monchengladbach vs Frankfurt | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/frank/index.m3u8?token=43566cc21399843b1a8d9e7f003df499d5105c56-db1bf7a0d639ac691063c1a7fa9d35a2-1797136527-1797135327&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="9" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Como vs Bologna | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Como vs Bologna | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/como/index.m3u8?token=b5ce256a3cd390495944869a84b02b84c1cb44f6-5fd733241ada752e53a68864ebf7a378-1797136527-1797135327&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="10" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Angers vs Strasbourg | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Angers vs Strasbourg | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/ang/index.m3u8?token=9add8c7d567e882cf8810e3a27de03ccc77e8f5a-610d5ab713e7ab9d0168bc02a5c3de5c-1797136528-1797135328&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="11" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Brest vs Troyes | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Brest vs Troyes | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/bres/index.m3u8?token=c7fad992733f8faa834b7642a794e0c0d2101af5-10f5415abc9e92211f067d58a8ab2219-1797136528-1797135328&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="12" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Le Havre vs Le Mans | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Le Havre vs Le Mans | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/hav/index.m3u8?token=d20c697153f1b1d1cddb306b9e217d69d3d955d7-c6f0b62319ab116bcbcb625f0eb48822-1797136528-1797135328&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="13" tvg-id="Soccer.Dummy.us" tvg-name="[Ligue 1] Nice vs Lens | Main Feed (FUTLX)" tvg-logo="https://ligue1.com/images/Logo_Ligue_1.webp" group-title="Live Events",[Ligue 1] Nice vs Lens | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://hej.futbolx.ryzn.pro/nic/index.m3u8?token=e4a47fa2cba4ada46864da2f5e1b3130e59ce5b2-8b9d721776e053596d58d2ab8767f69c-1797136529-1797135329&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="14" tvg-id="Soccer.Dummy.us" tvg-name="[La Liga] Real Betis vs Racing | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[La Liga] Real Betis vs Racing | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://bald.futbolx.ryzn.pro/bet/index.m3u8?token=eb9d1d25a41a21f895327e968ed9a3f0f9095ddc-79a6603d540ed89427904b8fa1c834e8-1797136525-1797135325&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="15" tvg-id="Soccer.Dummy.us" tvg-name="[Primeira Liga] Gil Vicente vs Sporting CP | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/14.png" group-title="Live Events",[Primeira Liga] Gil Vicente vs Sporting CP | Main Feed (FUTLX)
-#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
-#EXTVLCOPT:http-origin=https://www.futbol-x.top
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://bald.futbolx.ryzn.pro/spo/index.m3u8?token=26759b8341691c288e6a55c5762315befa8c97fc-3da8cc3472f5b1ef66f3854f3cde388c-1797136529-1797135329&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="16" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Main Feed (FUTLX)
+#EXTINF:-1 tvg-chno="1" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://jk.futbolx.ryzn.pro/spurs/index.m3u8
-#EXTINF:-1 tvg-chno="17" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Backup Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Backup Feed (FUTLX)
+#EXTINF:-1 tvg-chno="2" tvg-id="NBA.Basketball.Dummy.us" tvg-name="[NBA] Spurs vs Celtics | Backup Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nba.png" group-title="Live Events",[NBA] Spurs vs Celtics | Backup Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://jk.futbolx.ryzn.pro/celtics/index.m3u8
-#EXTINF:-1 tvg-chno="18" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Dmitry Bivol vs Callum Smith | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Dmitry Bivol vs Callum Smith | Main Feed (FUTLX)
+#EXTINF:-1 tvg-chno="3" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Dmitry Bivol vs Callum Smith | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Dmitry Bivol vs Callum Smith | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/dimi/index.m3u8?token=7c7ecdedeca55174bd77b78f65efedf04cee259b-40343cbb101f3ddb2273bbaadb47e498-1797136529-1797135329&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="19" tvg-id="UFC.247.Dummy.us" tvg-name="[UFC] UFC 335: Oliveira vs Lopes | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC-500x313.png" group-title="Live Events",[UFC] UFC 335: Oliveira vs Lopes | Main Feed (FUTLX)
+https://kj.futbolx.ryzn.pro/dimi/index.m3u8?token=016ec9208b0c9a1ddc52ac902696edb3a9fcf025-b3b53c5fbe21bd1f73c10e90864c0d32-1797137425-1797136225&remote=135.232.224.103
+#EXTINF:-1 tvg-chno="4" tvg-id="UFC.247.Dummy.us" tvg-name="[UFC] UFC 335: Oliveira vs Lopes | Main Feed (FUTLX)" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC-500x313.png" group-title="Live Events",[UFC] UFC 335: Oliveira vs Lopes | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/uf/index.m3u8?token=0a8874ab174e3a5af504eb0a7fe135ee80eda2d8-377dd77da682093a83b088f67cccc953-1797136526-1797135326&remote=20.120.231.209
-#EXTINF:-1 tvg-chno="20" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Lara vs Tim Tszyu | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Lara vs Tim Tszyu | Main Feed (FUTLX)
+https://kj.futbolx.ryzn.pro/uf/index.m3u8?token=96489c936006b65a9f1e703cae554803eb6f2c73-b3e8ee7194e149eca75789fc1177735f-1797137425-1797136225&remote=135.232.224.103
+#EXTINF:-1 tvg-chno="5" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Lara vs Tim Tszyu | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Lara vs Tim Tszyu | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://kj.futbolx.ryzn.pro/tsy/index.m3u8?token=ec2a0d5513e0abae745f1303049efdd38653a5f1-7c40e3ba5af899df24d66b130d9d2fe5-1797136528-1797135328&remote=20.120.231.209
+https://kj.futbolx.ryzn.pro/tsy/index.m3u8?token=e8f1cfacc5ae6f04b72c38abd5c048e2e22ceb88-0c62cbe44b3f49687ce4a5a3da3303cb-1797137425-1797136225&remote=135.232.224.103
