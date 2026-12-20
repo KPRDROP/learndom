@@ -3,14 +3,19 @@
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://ji.futbolx.ryzn.pro/fio/index.m3u8?token=987f361b2cbd47645233775e0e9e5a650f781de2-5da64b5fa87713957a14cebd39851cc6-1797771929-1797770729&remote=172.134.243.113
-#EXTINF:-1 tvg-chno="2" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)
+https://ji.futbolx.ryzn.pro/fio/index.m3u8?token=c3a535f18ae39eb6baa2c05c4e58ad1966c8bf0d-872cd59cf5750818720a7dc5ad72a0af-1797772830-1797771630&remote=52.173.182.162
+#EXTINF:-1 tvg-chno="2" tvg-id="Soccer.Dummy.us" tvg-name="[LaLiga] Rayo Vallecano vs Málaga | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/15.png" group-title="Live Events",[LaLiga] Rayo Vallecano vs Málaga | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://ji.futbolx.ryzn.pro/ant/index.m3u8?token=60ae6b7ce01c1b571b0ba22f05b63e2d3f2c8310-f2fa80d211c90683358e97384fbb7bba-1797771929-1797770729&remote=172.134.243.113
-#EXTINF:-1 tvg-chno="3" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)
+https://ji.futbolx.ryzn.pro/ray/index.m3u8?token=1e3660024bab7f997c9cb8ae96aab19c2e4a6378-6ea2f9e22861ea995bff9ad1d398e8e0-1797772830-1797771630&remote=52.173.182.162
+#EXTINF:-1 tvg-chno="3" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://ji.futbolx.ryzn.pro/dev/index.m3u8?token=24704df2fa6dd247e0e1af254de0daaa2313f2a6-886471a60f08ef4b9ce4e03934ec3776-1797771929-1797770729&remote=172.134.243.113
+https://ji.futbolx.ryzn.pro/ant/index.m3u8?token=683882a8772c9c318d0400889ef2e1da0ca7954b-88c8e09c8a177f1fc48afc7b952f8d94-1797772829-1797771629&remote=52.173.182.162
+#EXTINF:-1 tvg-chno="4" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://ji.futbolx.ryzn.pro/dev/index.m3u8?token=d40942a159ae4bd0479fe40fe02692d5e205ef17-66673629489935cc1228dc0601bea09e-1797772830-1797771630&remote=52.173.182.162
