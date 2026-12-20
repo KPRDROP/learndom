@@ -40,7 +40,7 @@ SPORT_URLS = {
         "NFL",
         #"MLB",
         "NHL",
-        "MMA",
+        "UFC",
         "Boxing",
         "F1",
     ]
