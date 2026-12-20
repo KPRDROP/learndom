@@ -1,11 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)
+#EXTINF:-1 tvg-chno="1" tvg-id="Soccer.Dummy.us" tvg-name="[Serie A] Fiorentina vs Bologna | Main Feed (FUTLX)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/12.png" group-title="Live Events",[Serie A] Fiorentina vs Bologna | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://ji.futbolx.ryzn.pro/ant/index.m3u8?token=0f92cb0819fe717a3b7f9d1a908647f2e27326bd-b0b7efd5f45795e8ecc3377a45e478df-1797766530-1797765330&remote=48.217.26.136
-#EXTINF:-1 tvg-chno="2" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)
+https://ji.futbolx.ryzn.pro/fio/index.m3u8?token=e8a38cdeef29a15e3fcdb3153f56afa26379b78b-767efac8e9f0f114ec4806ecb1829eac-1797767430-1797766230&remote=20.55.223.209
+#EXTINF:-1 tvg-chno="2" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Anthony Cacace vs Nick Ball | Main Feed (FUTLX)
 #EXTVLCOPT:http-referrer=https://www.futbol-x.top/
 #EXTVLCOPT:http-origin=https://www.futbol-x.top
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://ji.futbolx.ryzn.pro/dev/index.m3u8?token=d13cc04eaca638fd27d98eaef79da0d23deb601b-f4a0ea9e5282ffb7764167553fc64ff9-1797766530-1797765330&remote=48.217.26.136
+https://ji.futbolx.ryzn.pro/ant/index.m3u8?token=567c459f3819a7c49a232f39a7490c2498df64fb-6fb9280e925220082f54b664ea6b5b54-1797767430-1797766230&remote=20.55.223.209
+#EXTINF:-1 tvg-chno="3" tvg-id="PPV.EVENTS.Dummy.us" tvg-name="[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)" tvg-logo="https://files.catbox.moe/jd3pxq.png" group-title="Live Events",[Boxing] Devin Haney vs Liam Paro | Main Feed (FUTLX)
+#EXTVLCOPT:http-referrer=https://www.futbol-x.top/
+#EXTVLCOPT:http-origin=https://www.futbol-x.top
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
+https://ji.futbolx.ryzn.pro/dev/index.m3u8?token=0d4c46728b60ae8ab11f53e3dbdfa044d913da8a-d90f60f284fce8a8ef119771d5428015-1797767430-1797766230&remote=20.55.223.209
