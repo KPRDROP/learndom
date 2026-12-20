@@ -5,7 +5,7 @@ import base64
 import re
 from functools import partial
 from urllib.parse import urljoin
-from datetime import datetime
+from datetime import datetime, timezone
 
 from playwright.async_api import Browser, Page, TimeoutError, async_playwright
 from selectolax.lexbor import LexborHTMLParser as HTMLParser
@@ -32,19 +32,17 @@ USER_AGENT_ENCODED = "Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%
 REFERER = "https://sportsembed.store/"
 ORIGIN = "https://sportsembed.store"
 
-# Sport categories (paths matching the new site)
-SPORT_URLS = {
-    sport: urljoin(BASE_URL, sport.lower())
-    for sport in [
-        "Soccer",
-        "NBA",
-        "NFL",
-        "NHL",
-        "MLB",
-        "UFC",
-        "Boxing",
-        "F1",
-    ]
+# Sport categories (paths matching the new site).
+# Provide fallback paths so a missing category doesn't kill the scrape.
+SPORT_URLS: dict[str, list[str]] = {
+    "Soccer":  ["https://streamseast.team/soccer"],
+    "NBA":     ["https://streamseast.team/nba"],
+    "NFL":     ["https://streamseast.team/nfl"],
+    "NHL":     ["https://streamseast.team/nhl"],
+    "MLB":     ["https://streamseast.team/mlb"],
+    "UFC":     ["https://streamseast.team/ufc", "https://streamseast.team/mma"],
+    "Boxing":  ["https://streamseast.team/boxing"],
+    "F1":      ["https://streamseast.team/f1", "https://streamseast.team/formula1"],
 }
 
 # Map data-spn values to sport categories
@@ -58,22 +56,14 @@ SPN_TO_SPORT = {
     "boxing": "Boxing",
     "formula 1": "F1",
     "motorsport": "F1",
+    "motorsports": "F1",
 }
 
 
 def decode_stream_url(encoded_b64: str) -> str | None:
-    """
-    Decode the player source code's Base64 string:
-    1. Base64 decode
-    2. Reverse the string
-    Returns the correct m3u8 URL.
-    """
     try:
-        # Base64 decode
         decoded = base64.b64decode(encoded_b64).decode("utf-8", errors="ignore")
-        # Reverse the string
-        reversed_url = decoded[::-1]
-        # Validate it's an http(s) URL
+        reversed_url = decoded[::-1].strip()
         if reversed_url.startswith("http://") or reversed_url.startswith("https://"):
             return reversed_url
         return None
@@ -88,9 +78,7 @@ async def process_event(
     sport: str,
     event_name: str,
 ) -> tuple[str | None, str | None, str | None]:
-    """Process a single event page, return (event_name, iframe_src, stream_url)."""
-    nones = None, None
-
+    """Process a single event page, return (event_name, referer, stream_url)."""
     try:
         resp = await page.goto(
             url,
@@ -100,42 +88,38 @@ async def process_event(
 
         if not resp or resp.status != 200:
             log.error(f"URL {url_num}) Status Code: {resp.status if resp else 'None'}")
-            return (event_name, *nones)
+            return (event_name, None, None)
 
-        # Wait a moment for JS to execute and player source code to be inserted
-        await asyncio.sleep(2)
+        # Give the player script time to execute and inject STREAM_URL
+        await asyncio.sleep(1.5)
 
-        # Get full page source code (including dynamically inserted script content)
+        # Get full DOM source (includes inline <script> content)
         page_source = await page.content()
 
-        # Strategy 1: Find atob("...") pattern directly
-        atob_pattern = re.compile(r'atob\(["\']([A-Za-z0-9+/=]+)["\']\)')
-        matches = atob_pattern.findall(page_source)
-
-        for encoded in matches:
-            stream_url = decode_stream_url(encoded)
-            if stream_url:
-                log.info(f"URL {url_num}) Decoded stream: {stream_url[:80]}")
-                return (event_name, url, stream_url)
-
-        # Strategy 2: Find STREAM_URL = ... atob(...) pattern (as in the sample)
-        stream_url_pattern = re.compile(
-            r'STREAM_URL\s*=\s*atob\(["\']([A-Za-z0-9+/=]+)["\']\)'
+        # Primary pattern: STREAM_URL = atob("...")
+        primary = re.compile(
+            r'STREAM_URL\s*=\s*atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)'
         )
-        matches = stream_url_pattern.findall(page_source)
-
-        for encoded in matches:
+        for encoded in primary.findall(page_source):
             stream_url = decode_stream_url(encoded)
             if stream_url:
-                log.info(f"URL {url_num}) Decoded stream (STREAM_URL): {stream_url[:80]}")
+                log.info(f"URL {url_num}) Decoded STREAM_URL: {stream_url}")
                 return (event_name, url, stream_url)
 
-        # Strategy 3: Find any Base64-like long string, attempt decode
-        b64_pattern = re.compile(r'["\']([A-Za-z0-9+/=]{40,})["\']')
-        for encoded in b64_pattern.findall(page_source):
+        # Fallback: any atob("...") on the page
+        fallback = re.compile(r'atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)')
+        for encoded in fallback.findall(page_source):
             stream_url = decode_stream_url(encoded)
             if stream_url and ".m3u8" in stream_url:
-                log.info(f"URL {url_num}) Decoded stream (fallback): {stream_url[:80]}")
+                log.info(f"URL {url_num}) Decoded atob(): {stream_url}")
+                return (event_name, url, stream_url)
+
+        # Last-resort: scan for a base64 blob that decodes to a URL
+        b64_blob = re.compile(r'["\']([A-Za-z0-9+/=]{40,})["\']')
+        for encoded in b64_blob.findall(page_source):
+            stream_url = decode_stream_url(encoded)
+            if stream_url and ".m3u8" in stream_url:
+                log.info(f"URL {url_num}) Decoded fallback blob: {stream_url}")
                 return (event_name, url, stream_url)
 
         log.warning(f"URL {url_num}) No decodable stream URL found")
@@ -143,7 +127,7 @@ async def process_event(
 
     except Exception as e:
         log.warning(f"URL {url_num}) Error: {str(e)[:100]}")
-        return (event_name, *nones)
+        return (event_name, None, None)
 
 
 def clean_event_name(event_name: str) -> str:
@@ -160,37 +144,65 @@ def clean_event_name(event_name: str) -> str:
         flags=re.IGNORECASE,
     )
     cleaned = re.sub(r'\s*\|.*$', '', cleaned)
-
     return cleaned.strip() or "Sporting Event"
+
+
+def _to_aware(dt: datetime) -> datetime:
+    """Ensure a datetime is timezone-aware (UTC)."""
+    if dt.tzinfo is None:
+        return dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
+async def _fetch_category(urls_list: list[str]) -> tuple[object | None, str | None]:
+    """Try each fallback URL in order; return (html_response, resolved_url)."""
+    for u in urls_list:
+        try:
+            html = await network.request(u, log=log)
+            if html and html.content:
+                return html, u
+        except Exception as e:
+            log.debug(f"Category fetch failed for {u}: {e}")
+            continue
+    return None, None
 
 
 async def get_events(cached_links: set[str]) -> list[Event]:
     """Fetch all sport category pages, parse events from data-spn / data-q / href."""
-    now = Time.rn()
+    now = _to_aware(Time.rn().to_pydatetime() if hasattr(Time.rn(), "to_pydatetime") else Time.rn())
 
-    tasks = [network.request(url, log=log) for url in SPORT_URLS.values()]
-    results = await asyncio.gather(*tasks)
+    # Fetch all categories concurrently (each category may have fallbacks)
+    cat_tasks = [
+        _fetch_category(urls_list)
+        for urls_list in SPORT_URLS.values()
+    ]
+    cat_results = await asyncio.gather(*cat_tasks, return_exceptions=True)
+
+    soups: list[tuple[HTMLParser, str, str]] = []  # (soup, url, sport)
+    for sport, result in zip(SPORT_URLS.keys(), cat_results):
+        if isinstance(result, Exception) or result is None:
+            continue
+        html, resolved_url = result
+        if not html or not resolved_url:
+            log.warning(f"Category '{sport}' unavailable (all URLs failed)")
+            continue
+        try:
+            soups.append((HTMLParser(html.content), resolved_url, sport))
+        except Exception as e:
+            log.warning(f"Category '{sport}' parse error: {e}")
 
     events: list[Event] = []
 
-    if not (
-        soups := [(HTMLParser(html.content), html.url) for html in results if html]
-    ):
+    if not soups:
         return events
 
-    # Time window: 6 hours before to 12 hours after
-    start_dt = now.delta(hours=-6)
-    end_dt = now.delta(hours=12)
+    # Time window: 6h before → 12h after (all timezone-aware UTC)
+    start_dt = now.replace(microsecond=0) + __import__("datetime").timedelta(hours=-6)
+    end_dt = now.replace(microsecond=0) + __import__("datetime").timedelta(hours=12)
 
-    for soup, url in soups:
-        # Determine sport category: prefer data-spn, fallback to URL
-        default_sport = next(
-            (k for k, v in SPORT_URLS.items() if v == url), "Live Event"
-        )
-
-        # New site structure: <a class="gm ..." href="/match/..." data-spn="..." data-q="...">
-        # Also try generic a[href^="/match/"]
-        for event in soup.css('a[href^="/match/"]'):
+    for soup, url, default_sport in soups:
+        # Event links: <a href="/match/..." data-spn="..." data-q="...">
+        for event in soup.css('a[href*="/match/"]'):
             href = event.attributes.get("href")
             if not href:
                 continue
@@ -199,51 +211,54 @@ async def get_events(cached_links: set[str]) -> list[Event]:
             if link in cached_links:
                 continue
 
-            # Get sport from data-spn
+            # Sport from data-spn (fallback to category default)
             spn = (event.attributes.get("data-spn") or "").lower().strip()
             sport = SPN_TO_SPORT.get(spn, default_sport)
 
-            # Get event name from data-q, fallback to title or text
-            event_name = (
+            # Event name from data-q, fallback to title / text
+            raw_name = (
                 event.attributes.get("data-q")
                 or event.attributes.get("title")
                 or event.text(strip=True)
             )
-            event_name = clean_event_name(event_name)
-
+            event_name = clean_event_name(raw_name)
             if not event_name or len(event_name) < 3:
                 continue
 
-            # Try to get timestamp from data-ts attribute
+            # Timestamp from data-ts (Unix seconds), else now
             data_ts = event.attributes.get("data-ts")
-            if data_ts and data_ts.isdigit():
-                event_dt = datetime.fromtimestamp(int(data_ts))
+            has_ts = bool(data_ts and data_ts.lstrip("-").isdigit())
+            if has_ts:
+                event_dt = datetime.fromtimestamp(int(data_ts), tz=timezone.utc)
             else:
-                # No timestamp: use current time as fallback (include it)
                 event_dt = now
 
-            # Time filter (only if timestamp is available)
-            if data_ts and data_ts.isdigit():
-                if not start_dt <= event_dt <= end_dt:
-                    continue
+            # Time filter (only apply if a real timestamp existed)
+            if has_ts and not (start_dt <= event_dt <= end_dt):
+                continue
 
             events.append(
                 Event(
                     sport=sport,
                     link=link,
                     timestamp=event_dt.timestamp(),
-                    name=event_name,  # Store name for later use
                 )
             )
+            # Stash the name on the Event instance so scrape() can reuse it
+            try:
+                setattr(events[-1], "name", event_name)
+            except Exception:
+                pass
 
-    # Deduplicate
-    seen_links = set()
-    unique_events = []
+    # Deduplicate by link, preferring entries with a name
+    seen: dict[str, Event] = {}
     for ev in events:
-        if ev.link not in seen_links:
-            seen_links.add(ev.link)
-            unique_events.append(ev)
+        if ev.link not in seen:
+            seen[ev.link] = ev
+        elif getattr(ev, "name", None) and not getattr(seen[ev.link], "name", None):
+            seen[ev.link] = ev
 
+    unique_events = list(seen.values())
     log.info(f"Found {len(unique_events)} unique events (after deduplication)")
     return unique_events
 
@@ -269,7 +284,6 @@ async def scrape(browser: Browser) -> None:
         async with network.event_context(browser) as context:
             for i, ev in enumerate(events, start=1):
                 async with network.event_page(context) as page:
-                    # Use event name stored during get_events
                     event_name = getattr(ev, "name", f"Event {i}")
 
                     handler = partial(
@@ -281,7 +295,7 @@ async def scrape(browser: Browser) -> None:
                         event_name=event_name,
                     )
 
-                    name, ifr_src, source = await network.safe_process(
+                    name, referer, source = await network.safe_process(
                         handler,
                         url_num=i,
                         timeout_return=(event_name, None, None),
@@ -299,7 +313,7 @@ async def scrape(browser: Browser) -> None:
                     entry = {
                         "source": source,
                         "logo": logo,
-                        "refer": ifr_src,
+                        "refer": referer,
                         "timestamp": ev.timestamp,
                         "tvg-id": tvg_id or "Live.Event.us",
                         "link": ev.link,
@@ -329,14 +343,14 @@ def generate_playlists() -> None:
             f.write("#EXTM3U\n# No events available\n")
         return
 
-    ts = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+    ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     header = (
         f'#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"\n'
         f"# Last Updated: {ts}\n"
         f"# Total Streams: {len(urls)}\n\n"
     )
 
-    # Generate VLC playlist
+    # VLC playlist
     try:
         with open(VLC_OUTPUT, "w", encoding="utf-8") as f:
             f.write(header)
@@ -349,7 +363,6 @@ def generate_playlists() -> None:
                     "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
                 )
                 tvg_id = event_data.get("tvg-id", "Live.Event.us")
-
                 if not url:
                     continue
 
@@ -370,7 +383,7 @@ def generate_playlists() -> None:
     except Exception as e:
         log.error(f"Error generating VLC playlist: {e}")
 
-    # Generate TiviMate playlist
+    # TiviMate playlist
     try:
         with open(TIVIMATE_OUTPUT, "w", encoding="utf-8") as f:
             f.write(header)
@@ -383,7 +396,6 @@ def generate_playlists() -> None:
                     "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png",
                 )
                 tvg_id = event_data.get("tvg-id", "Live.Event.us")
-
                 if not url:
                     continue
 
@@ -405,7 +417,7 @@ def generate_playlists() -> None:
 
 
 async def main() -> None:
-    """Main function to run the scraper and generate playlists."""
+    """Main entry point."""
     log.info("Starting SPFIT scraper")
 
     try:
