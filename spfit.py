@@ -19,7 +19,7 @@ TAG = "SPFIT"
 
 CACHE_FILE = Cache(TAG, exp=28_800)
 
-BASE_URL = "https://streamseast.dad"
+BASE_URL = "https://streamseast.team"
 
 # Output files
 VLC_OUTPUT = "spfit_vlc.m3u8"
