@@ -1,2 +1,46 @@
-#EXTM3U
-# No events available
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
+# Last Updated: 2026-12-21 00:03 UTC
+# Total Streams: 7
+
+#EXTINF:-1 tvg-chno="1" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Mon Dec 21 2026 · 03:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Mon Dec 21 2026 · 03:00 +04 (SPFIT)
+#EXTVLCOPT:http-referrer=https://sportsembed.store/
+#EXTVLCOPT:http-origin=https://sportsembed.store
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://signalstem.s3.eu-central-1.amazonaws.com/heat.m3u8
+
+#EXTINF:-1 tvg-chno="2" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Mon Dec 21 2026 · 04:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Mon Dec 21 2026 · 04:00 +04 (SPFIT)
+#EXTVLCOPT:http-referrer=https://sportsembed.store/
+#EXTVLCOPT:http-origin=https://sportsembed.store
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://signalstem.s3.eu-central-1.amazonaws.com/pelicans.m3u8
+
+#EXTINF:-1 tvg-chno="3" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Mon Dec 21 2026 · 05:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Mon Dec 21 2026 · 05:00 +04 (SPFIT)
+#EXTVLCOPT:http-referrer=https://sportsembed.store/
+#EXTVLCOPT:http-origin=https://sportsembed.store
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://signalstem.s3.eu-central-1.amazonaws.com/packers.m3u8
+
+#EXTINF:-1 tvg-chno="4" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Mon Dec 21 2026 · 07:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Mon Dec 21 2026 · 07:00 +04 (SPFIT)
+#EXTVLCOPT:http-referrer=https://sportsembed.store/
+#EXTVLCOPT:http-origin=https://sportsembed.store
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://dendritedrive.s3.eu-north-1.amazonaws.com/steelers.m3u8
+
+#EXTINF:-1 tvg-chno="5" tvg-id="Football.Dummy.us" tvg-name="[NFL] Mon Dec 21 2026 · 01:05 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] Mon Dec 21 2026 · 01:05 +04 (SPFIT)
+#EXTVLCOPT:http-referrer=https://sportsembed.store/
+#EXTVLCOPT:http-origin=https://sportsembed.store
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://dendritedrive.s3.eu-north-1.amazonaws.com/cardinals.m3u8
+
+#EXTINF:-1 tvg-chno="6" tvg-id="Football.Dummy.us" tvg-name="[NFL] Mon Dec 21 2026 · 01:25 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] Mon Dec 21 2026 · 01:25 +04 (SPFIT)
+#EXTVLCOPT:http-referrer=https://sportsembed.store/
+#EXTVLCOPT:http-origin=https://sportsembed.store
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://dendritedrive.s3.eu-north-1.amazonaws.com/rams.m3u8
+
+#EXTINF:-1 tvg-chno="7" tvg-id="Football.Dummy.us" tvg-name="[NFL] Mon Dec 21 2026 · 05:20 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] Mon Dec 21 2026 · 05:20 +04 (SPFIT)
+#EXTVLCOPT:http-referrer=https://sportsembed.store/
+#EXTVLCOPT:http-origin=https://sportsembed.store
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+https://dendritedrive.s3.eu-north-1.amazonaws.com/vikings.m3u8
+
