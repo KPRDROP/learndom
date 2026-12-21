@@ -212,8 +212,8 @@ async def get_events(cached_links: set[str]) -> list[Event]:
     if not soups:
         return events
 
-    start_dt = now + timedelta(hours=-6)
-    end_dt = now + timedelta(hours=12)
+    start_dt = now + timedelta(hours=-24)
+    end_dt = now + timedelta(hours=24)
 
     for soup, url, default_sport in soups:
         for event in soup.css('a[href*="/match/"]'):
