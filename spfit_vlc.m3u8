@@ -1,40 +1,34 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Last Updated: 2026-12-22 02:10 UTC
-# Total Streams: 6
+# Last Updated: 2026-12-22 02:40 UTC
+# Total Streams: 5
 
-#EXTINF:-1 tvg-chno="1" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 04:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 04:00 +04 (SPFIT)
+#EXTINF:-1 tvg-chno="1" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 04:30 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 04:30 +04 (SPFIT)
 #EXTVLCOPT:http-referrer=https://sportsembed.store/
 #EXTVLCOPT:http-origin=https://sportsembed.store
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://dendritedrive.s3.eu-north-1.amazonaws.com/hornets.m3u8
+https://signalstem.s3.eu-central-1.amazonaws.com/heat.m3u8
 
-#EXTINF:-1 tvg-chno="2" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 04:30 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 04:30 +04 (SPFIT)
+#EXTINF:-1 tvg-chno="2" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 05:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 05:00 +04 (SPFIT)
 #EXTVLCOPT:http-referrer=https://sportsembed.store/
 #EXTVLCOPT:http-origin=https://sportsembed.store
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://dendritedrive.s3.eu-north-1.amazonaws.com/heat.m3u8
+https://signalstem.s3.eu-central-1.amazonaws.com/spurs.m3u8
 
-#EXTINF:-1 tvg-chno="3" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 05:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 05:00 +04 (SPFIT)
+#EXTINF:-1 tvg-chno="3" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 07:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 07:00 +04 (SPFIT)
 #EXTVLCOPT:http-referrer=https://sportsembed.store/
 #EXTVLCOPT:http-origin=https://sportsembed.store
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://dendritedrive.s3.eu-north-1.amazonaws.com/spurs.m3u8
+https://signalstem.s3.eu-central-1.amazonaws.com/lakers.m3u8
 
-#EXTINF:-1 tvg-chno="4" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 07:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 07:00 +04 (SPFIT)
+#EXTINF:-1 tvg-chno="4" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 07:30 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 07:30 +04 (SPFIT)
 #EXTVLCOPT:http-referrer=https://sportsembed.store/
 #EXTVLCOPT:http-origin=https://sportsembed.store
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://dendritedrive.s3.eu-north-1.amazonaws.com/lakers.m3u8
+https://signalstem.s3.eu-central-1.amazonaws.com/steelers.m3u8
 
-#EXTINF:-1 tvg-chno="5" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Tue Dec 22 2026 · 07:30 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Tue Dec 22 2026 · 07:30 +04 (SPFIT)
+#EXTINF:-1 tvg-chno="5" tvg-id="Football.Dummy.us" tvg-name="[NFL] Tue Dec 22 2026 · 05:15 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] Tue Dec 22 2026 · 05:15 +04 (SPFIT)
 #EXTVLCOPT:http-referrer=https://sportsembed.store/
 #EXTVLCOPT:http-origin=https://sportsembed.store
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://dendritedrive.s3.eu-north-1.amazonaws.com/steelers.m3u8
-
-#EXTINF:-1 tvg-chno="6" tvg-id="Football.Dummy.us" tvg-name="[NFL] Tue Dec 22 2026 · 05:15 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] Tue Dec 22 2026 · 05:15 +04 (SPFIT)
-#EXTVLCOPT:http-referrer=https://sportsembed.store/
-#EXTVLCOPT:http-origin=https://sportsembed.store
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://dendritedrive.s3.eu-north-1.amazonaws.com/chiefs.m3u8
+https://signalstem.s3.eu-central-1.amazonaws.com/chiefs.m3u8
 
