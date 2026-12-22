@@ -54,6 +54,47 @@ SPN_TO_SPORT = {
     "motorsports": "F1",
 }
 
+# Acronyms to keep uppercase when capitalizing event names
+ACRONYMS = {
+    "nba", "nfl", "nhl", "mlb", "ufc", "f1", "wwe", "ncaa", "ncaaf", "ncaab",
+    "mls", "fifa", "uefa", "fiba", "wnba", "nascar", "indycar", "motogp",
+    "wbc", "wba", "ibf", "wbo", "bellator", "pfl", "one", "ksw",
+}
+# Words to keep lowercase (except at the start of the string)
+LOWERCASE = {"vs", "v", "at", "and", "of", "the", "in", "on", "for", "to", "a", "an"}
+
+
+def capitalize_event_name(name: str) -> str:
+    if not name:
+        return name
+    words = name.split()
+    result = []
+    for i, w in enumerate(words):
+        # Strip trailing punctuation for matching, but keep original for output
+        core = w.strip(".,!?;:").lower()
+        trailing = w[len(w.rstrip(".,!?;:")):]  # punctuation at end
+        if core in ACRONYMS:
+            result.append(w.upper())
+        elif core in LOWERCASE and i > 0:
+            result.append(core + trailing.lower())
+        else:
+            # Capitalize first letter, keep rest as-is (preserve mixed case like 'McGregor')
+            if w and w[0].isalpha():
+                result.append(w[0].upper() + w[1:])
+            else:
+                result.append(w)
+    return " ".join(result)
+
+
+def format_event_date(ts: float | int) -> str:
+    """Format Unix timestamp as 'Tue Dec 22 2026 · 07:00 +04' in +04 timezone."""
+    tz = timezone(timedelta(hours=4))
+    dt = datetime.fromtimestamp(int(ts), tz=tz)
+    tz_str = dt.strftime("%z")  # e.g. '+0400'
+    if len(tz_str) == 5 and tz_str.endswith("00"):
+        tz_str = tz_str[:3]  # '+04'
+    return dt.strftime("%a %b %d %Y · %H:%M ") + tz_str
+
 
 def decode_stream_url(encoded_b64: str) -> str | None:
     """Base64 decode + reverse string -> m3u8 URL."""
@@ -69,7 +110,6 @@ def decode_stream_url(encoded_b64: str) -> str | None:
 
 def _extract_stream_from_source(page_source: str) -> str | None:
     """从页面源码中提取 atob() 编码的 m3u8 URL（多级 fallback）。"""
-    # 策略 1: STREAM_URL = atob("...")（精确匹配）
     patterns = [
         r'STREAM_URL\s*=\s*atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)',
         r'atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)',
@@ -79,13 +119,10 @@ def _extract_stream_from_source(page_source: str) -> str | None:
             url = decode_stream_url(encoded)
             if url and ".m3u8" in url:
                 return url
-
-    # 策略 2: 任何长 base64 字符串，尝试解码
     for encoded in re.findall(r'["\']([A-Za-z0-9+/=]{40,})["\']', page_source):
         url = decode_stream_url(encoded)
         if url and ".m3u8" in url:
             return url
-
     return None
 
 
@@ -100,11 +137,8 @@ async def process_event(
     captured_m3u8: list[str] = []
 
     def on_response(response):
-        """监听所有响应，捕获 m3u8 URL。"""
-        resp_url = response.url
-        if ".m3u8" in resp_url:
-            # 过滤掉明显不是主流的（可选）
-            captured_m3u8.append(resp_url)
+        if ".m3u8" in response.url:
+            captured_m3u8.append(response.url)
 
     page.on("response", on_response)
 
@@ -119,19 +153,14 @@ async def process_event(
             log.error(f"URL {url_num}) Status Code: {resp.status if resp else 'None'}")
             return (event_name, None, None)
 
-        # 等待播放器初始化并触发 m3u8 请求
-        # 先等 video 元素出现（播放器已挂载）
         try:
             await page.wait_for_selector("video", timeout=8_000)
         except TimeoutError:
             log.debug(f"URL {url_num}) No <video> element found")
 
-        # 额外等待，确保 hls.js 发起 m3u8 请求
         await asyncio.sleep(3)
 
-        # 策略 1: 网络拦截到了 m3u8
         if captured_m3u8:
-            # 优先选包含 "master" 或 "index" 的，否则取第一个
             preferred = next(
                 (u for u in captured_m3u8 if "master" in u.lower() or "index" in u.lower()),
                 captured_m3u8[0],
@@ -139,7 +168,6 @@ async def process_event(
             log.info(f"URL {url_num}) Intercepted m3u8: {preferred}")
             return (event_name, url, preferred)
 
-        # 策略 2: 从页面源码解析 atob()
         page_source = await page.content()
         stream_url = _extract_stream_from_source(page_source)
         if stream_url:
@@ -212,8 +240,8 @@ async def get_events(cached_links: set[str]) -> list[Event]:
     if not soups:
         return events
 
-    start_dt = now + timedelta(hours=-24)
-    end_dt = now + timedelta(hours=24)
+    start_dt = now + timedelta(hours=-6)
+    end_dt = now + timedelta(hours=12)
 
     for soup, url, default_sport in soups:
         for event in soup.css('a[href*="/match/"]'):
@@ -241,15 +269,20 @@ async def get_events(cached_links: set[str]) -> list[Event]:
             has_ts = bool(data_ts and data_ts.lstrip("-").isdigit())
             if has_ts:
                 event_dt = datetime.fromtimestamp(int(data_ts), tz=timezone.utc)
+                ts_val = int(data_ts)
             else:
                 event_dt = now
+                ts_val = now.timestamp()
 
             if has_ts and not (start_dt <= event_dt <= end_dt):
                 continue
 
             ev = Event(sport=sport, link=link, timestamp=event_dt.timestamp())
+            # Attach formatted metadata
             try:
-                setattr(ev, "name", event_name)
+                setattr(ev, "name", capitalize_event_name(event_name))
+                setattr(ev, "event_date", format_event_date(ts_val))
+                setattr(ev, "sport_label", sport)
             except Exception:
                 pass
             events.append(ev)
@@ -283,6 +316,8 @@ async def scrape(browser: Browser) -> None:
             for i, ev in enumerate(events, start=1):
                 async with network.event_page(context) as page:
                     event_name = getattr(ev, "name", f"Event {i}")
+                    event_date = getattr(ev, "event_date", "")
+                    sport_label = getattr(ev, "sport_label", ev.sport)
 
                     handler = partial(
                         process_event,
@@ -305,7 +340,9 @@ async def scrape(browser: Browser) -> None:
                         name = event_name or f"Event {i}"
 
                     tvg_id, logo = leagues.get_tvg_info(ev.sport, name)
-                    key = f"[{ev.sport}] {name} ({TAG})"
+
+                    # Key includes event name + date
+                    key = f"[{sport_label}] {name} - {event_date} ({TAG})"
 
                     entry = {
                         "source": source,
@@ -314,6 +351,9 @@ async def scrape(browser: Browser) -> None:
                         "timestamp": ev.timestamp,
                         "tvg-id": tvg_id or "Live.Event.us",
                         "link": ev.link,
+                        "event_name": name,        # capitalized event name
+                        "event_date": event_date,  # 'Tue Dec 22 2026 · 07:00 +04'
+                        "sport": sport_label,
                     }
                     cached_urls[key] = entry
 
@@ -344,20 +384,31 @@ def generate_playlists() -> None:
         f"# Total Streams: {len(urls)}\n\n"
     )
 
+    # VLC playlist
     try:
         with open(VLC_OUTPUT, "w", encoding="utf-8") as f:
             f.write(header)
             ch_no = 1
-            for event_name, event_data in urls.items():
+            for key, event_data in urls.items():
                 url = event_data.get("source")
                 logo = event_data.get("logo", "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png")
                 tvg_id = event_data.get("tvg-id", "Live.Event.us")
+                sport_label = event_data.get("sport", "")
+                event_name = event_data.get("event_name", "")
+                event_date = event_data.get("event_date", "")
+
                 if not url:
                     continue
-                clean_name = clean_event_name(event_name)
+
+                event_name = clean_event_name(event_name)
+                # Full tvg-name: '[NBA] Wizards vs Toronto Raptors NBA - Tue Dec 22 2026 · 07:00 +04 (SPFIT)'
+                tvg_name = f"[{sport_label}] {event_name} - {event_date} ({TAG})" if event_name else f"[{sport_label}] {event_date} ({TAG})"
+                # Display name: '[NBA] Tue Dec 22 2026 · 07:00 +04 (SPFIT)'
+                display_name = f"[{sport_label}] {event_date} ({TAG})"
+
                 f.write(
-                    f'#EXTINF:-1 tvg-chno="{ch_no}" tvg-id="{tvg_id}" tvg-name="{clean_name}" '
-                    f'tvg-logo="{logo}" group-title="Live Events",{clean_name}\n'
+                    f'#EXTINF:-1 tvg-chno="{ch_no}" tvg-id="{tvg_id}" tvg-name="{tvg_name}" '
+                    f'tvg-logo="{logo}" group-title="Live Events",{display_name}\n'
                 )
                 f.write(f"#EXTVLCOPT:http-referrer={REFERER}\n")
                 f.write(f"#EXTVLCOPT:http-origin={ORIGIN}\n")
@@ -368,20 +419,29 @@ def generate_playlists() -> None:
     except Exception as e:
         log.error(f"Error generating VLC playlist: {e}")
 
+    # TiviMate playlist
     try:
         with open(TIVIMATE_OUTPUT, "w", encoding="utf-8") as f:
             f.write(header)
             ch_no = 1
-            for event_name, event_data in urls.items():
+            for key, event_data in urls.items():
                 url = event_data.get("source")
                 logo = event_data.get("logo", "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png")
                 tvg_id = event_data.get("tvg-id", "Live.Event.us")
+                sport_label = event_data.get("sport", "")
+                event_name = event_data.get("event_name", "")
+                event_date = event_data.get("event_date", "")
+
                 if not url:
                     continue
-                clean_name = clean_event_name(event_name)
+
+                event_name = clean_event_name(event_name)
+                tvg_name = f"[{sport_label}] {event_name} - {event_date} ({TAG})" if event_name else f"[{sport_label}] {event_date} ({TAG})"
+                display_name = f"[{sport_label}] {event_date} ({TAG})"
+
                 f.write(
-                    f'#EXTINF:-1 tvg-chno="{ch_no}" tvg-id="{tvg_id}" tvg-name="{clean_name}" '
-                    f'tvg-logo="{logo}" group-title="Live Events",{clean_name}\n'
+                    f'#EXTINF:-1 tvg-chno="{ch_no}" tvg-id="{tvg_id}" tvg-name="{tvg_name}" '
+                    f'tvg-logo="{logo}" group-title="Live Events",{display_name}\n'
                 )
                 f.write(
                     f"{url}|referer={REFERER}|origin={ORIGIN}|user-agent={USER_AGENT_ENCODED}\n\n"
