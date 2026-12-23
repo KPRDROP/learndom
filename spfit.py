@@ -54,46 +54,16 @@ SPN_TO_SPORT = {
     "motorsports": "F1",
 }
 
-# Acronyms to keep uppercase when capitalizing event names
-ACRONYMS = {
-    "nba", "nfl", "nhl", "mlb", "ufc", "f1", "wwe", "ncaa", "ncaaf", "ncaab",
-    "mls", "fifa", "uefa", "fiba", "wnba", "nascar", "indycar", "motogp",
-    "wbc", "wba", "ibf", "wbo", "bellator", "pfl", "one", "ksw",
-}
-# Words to keep lowercase (except at the start of the string)
-LOWERCASE = {"vs", "v", "at", "and", "of", "the", "in", "on", "for", "to", "a", "an"}
+# Module-level metadata store keyed by link — avoids Event class constraints
+# {link: {"name": str, "event_date": str, "sport": str}}
+EVENT_META: dict[str, dict[str, str]] = {}
 
 
-def capitalize_event_name(name: str) -> str:
-    if not name:
-        return name
-    words = name.split()
-    result = []
-    for i, w in enumerate(words):
-        # Strip trailing punctuation for matching, but keep original for output
-        core = w.strip(".,!?;:").lower()
-        trailing = w[len(w.rstrip(".,!?;:")):]  # punctuation at end
-        if core in ACRONYMS:
-            result.append(w.upper())
-        elif core in LOWERCASE and i > 0:
-            result.append(core + trailing.lower())
-        else:
-            # Capitalize first letter, keep rest as-is (preserve mixed case like 'McGregor')
-            if w and w[0].isalpha():
-                result.append(w[0].upper() + w[1:])
-            else:
-                result.append(w)
-    return " ".join(result)
-
-
-def format_event_date(ts: float | int) -> str:
-    """Format Unix timestamp as 'Tue Dec 22 2026 · 07:00 +04' in +04 timezone."""
-    tz = timezone(timedelta(hours=4))
-    dt = datetime.fromtimestamp(int(ts), tz=tz)
-    tz_str = dt.strftime("%z")  # e.g. '+0400'
-    if len(tz_str) == 5 and tz_str.endswith("00"):
-        tz_str = tz_str[:3]  # '+04'
-    return dt.strftime("%a %b %d %Y · %H:%M ") + tz_str
+def _name_from_slug(href: str) -> str:
+    m = re.search(r'/match/\d+-([^/?#]+)', href or "")
+    if m:
+        return m.group(1).replace("-", " ").strip().lower()
+    return ""
 
 
 def decode_stream_url(encoded_b64: str) -> str | None:
@@ -109,7 +79,7 @@ def decode_stream_url(encoded_b64: str) -> str | None:
 
 
 def _extract_stream_from_source(page_source: str) -> str | None:
-    """从页面源码中提取 atob() 编码的 m3u8 URL（多级 fallback）。"""
+    """Extract atob()-encoded m3u8 URL from page source (multi-level fallback)."""
     patterns = [
         r'STREAM_URL\s*=\s*atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)',
         r'atob\(\s*["\']([A-Za-z0-9+/=]+)["\']\s*\)',
@@ -133,7 +103,7 @@ async def process_event(
     sport: str,
     event_name: str,
 ) -> tuple[str | None, str | None, str | None]:
-    """处理单个事件页，优先拦截 m3u8 网络请求，fallback 解析源码。"""
+    """Process a single event page. Intercept m3u8 requests, fallback to source parsing."""
     captured_m3u8: list[str] = []
 
     def on_response(response):
@@ -187,7 +157,7 @@ async def process_event(
 
 def clean_event_name(event_name: str) -> str:
     if not event_name:
-        return "Sporting Event"
+        return ""
     cleaned = event_name.replace(",", "")
     cleaned = re.sub(r'\s+', ' ', cleaned)
     cleaned = re.sub(
@@ -197,7 +167,7 @@ def clean_event_name(event_name: str) -> str:
         flags=re.IGNORECASE,
     )
     cleaned = re.sub(r'\s*\|.*$', '', cleaned)
-    return cleaned.strip() or "Sporting Event"
+    return cleaned.strip()
 
 
 def _to_aware(dt: datetime) -> datetime:
@@ -244,7 +214,12 @@ async def get_events(cached_links: set[str]) -> list[Event]:
     end_dt = now + timedelta(hours=12)
 
     for soup, url, default_sport in soups:
-        for event in soup.css('a[href*="/match/"]'):
+        # Match both /match/ links and category links that carry data-q
+        candidates = soup.css('a[href*="/match/"]')
+        if not candidates:
+            candidates = soup.css('a[data-q]')
+
+        for event in candidates:
             href = event.attributes.get("href")
             if not href:
                 continue
@@ -256,13 +231,15 @@ async def get_events(cached_links: set[str]) -> list[Event]:
             spn = (event.attributes.get("data-spn") or "").lower().strip()
             sport = SPN_TO_SPORT.get(spn, default_sport)
 
+            # Event name priority: data-q -> title -> link slug -> text
             raw_name = (
                 event.attributes.get("data-q")
                 or event.attributes.get("title")
+                or _name_from_slug(href)
                 or event.text(strip=True)
             )
             event_name = clean_event_name(raw_name)
-            if not event_name or len(event_name) < 3:
+            if not event_name:
                 continue
 
             data_ts = event.attributes.get("data-ts")
@@ -278,25 +255,33 @@ async def get_events(cached_links: set[str]) -> list[Event]:
                 continue
 
             ev = Event(sport=sport, link=link, timestamp=event_dt.timestamp())
-            # Attach formatted metadata
-            try:
-                setattr(ev, "name", capitalize_event_name(event_name))
-                setattr(ev, "event_date", format_event_date(ts_val))
-                setattr(ev, "sport_label", sport)
-            except Exception:
-                pass
             events.append(ev)
+
+            # Store metadata in module-level dict (bulletproof against Event constraints)
+            EVENT_META[link] = {
+                "name": event_name,
+                "event_date": format_event_date(ts_val),
+                "sport": sport,
+            }
 
     seen: dict[str, Event] = {}
     for ev in events:
         if ev.link not in seen:
             seen[ev.link] = ev
-        elif getattr(ev, "name", None) and not getattr(seen[ev.link], "name", None):
-            seen[ev.link] = ev
 
     unique_events = list(seen.values())
     log.info(f"Found {len(unique_events)} unique events (after deduplication)")
     return unique_events
+
+
+def format_event_date(ts: float | int) -> str:
+    """Format Unix timestamp as 'Tue Dec 22 2026 · 07:00 +04' in +04 timezone."""
+    tz = timezone(timedelta(hours=4))
+    dt = datetime.fromtimestamp(int(ts), tz=tz)
+    tz_str = dt.strftime("%z")
+    if len(tz_str) == 5 and tz_str.endswith("00"):
+        tz_str = tz_str[:3]
+    return dt.strftime("%a %b %d %Y · %H:%M ") + tz_str
 
 
 async def scrape(browser: Browser) -> None:
@@ -315,9 +300,10 @@ async def scrape(browser: Browser) -> None:
         async with network.event_context(browser) as context:
             for i, ev in enumerate(events, start=1):
                 async with network.event_page(context) as page:
-                    event_name = getattr(ev, "name", f"Event {i}")
-                    event_date = getattr(ev, "event_date", "")
-                    sport_label = getattr(ev, "sport_label", ev.sport)
+                    meta = EVENT_META.get(ev.link, {})
+                    event_name = meta.get("name") or f"Event {i}"
+                    event_date = meta.get("event_date", "")
+                    sport_label = meta.get("sport") or ev.sport
 
                     handler = partial(
                         process_event,
@@ -336,13 +322,12 @@ async def scrape(browser: Browser) -> None:
                         log=log,
                     )
 
-                    if not name:
-                        name = event_name or f"Event {i}"
+                    # Final event name: prefer returned name, then meta, then fallback
+                    final_name = clean_event_name(name or "") or event_name or f"Event {i}"
 
-                    tvg_id, logo = leagues.get_tvg_info(ev.sport, name)
+                    tvg_id, logo = leagues.get_tvg_info(ev.sport, final_name)
 
-                    # Key includes event name + date
-                    key = f"[{sport_label}] {name} - {event_date} ({TAG})"
+                    key = f"[{sport_label}] {final_name} ({TAG})"
 
                     entry = {
                         "source": source,
@@ -351,8 +336,8 @@ async def scrape(browser: Browser) -> None:
                         "timestamp": ev.timestamp,
                         "tvg-id": tvg_id or "Live.Event.us",
                         "link": ev.link,
-                        "event_name": name,        # capitalized event name
-                        "event_date": event_date,  # 'Tue Dec 22 2026 · 07:00 +04'
+                        "event_name": final_name,
+                        "event_date": event_date,
                         "sport": sport_label,
                     }
                     cached_urls[key] = entry
@@ -394,17 +379,13 @@ def generate_playlists() -> None:
                 logo = event_data.get("logo", "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png")
                 tvg_id = event_data.get("tvg-id", "Live.Event.us")
                 sport_label = event_data.get("sport", "")
-                event_name = event_data.get("event_name", "")
-                event_date = event_data.get("event_date", "")
+                event_name = clean_event_name(event_data.get("event_name", ""))
 
                 if not url:
                     continue
 
-                event_name = clean_event_name(event_name)
-                # Full tvg-name: '[NBA] Wizards vs Toronto Raptors NBA - Tue Dec 22 2026 · 07:00 +04 (SPFIT)'
-                tvg_name = f"[{sport_label}] {event_name} - {event_date} ({TAG})" if event_name else f"[{sport_label}] {event_date} ({TAG})"
-                # Display name: '[NBA] Tue Dec 22 2026 · 07:00 +04 (SPFIT)'
-                display_name = f"[{sport_label}] {event_date} ({TAG})"
+                tvg_name = f"[{sport_label}] {event_name} ({TAG})" if event_name else f"[{sport_label}] ({TAG})"
+                display_name = f"[{sport_label}] ({TAG})"
 
                 f.write(
                     f'#EXTINF:-1 tvg-chno="{ch_no}" tvg-id="{tvg_id}" tvg-name="{tvg_name}" '
@@ -429,15 +410,13 @@ def generate_playlists() -> None:
                 logo = event_data.get("logo", "https://i.gyazo.com/1c4aa937f5ea01b0f29bb27adb59884c.png")
                 tvg_id = event_data.get("tvg-id", "Live.Event.us")
                 sport_label = event_data.get("sport", "")
-                event_name = event_data.get("event_name", "")
-                event_date = event_data.get("event_date", "")
+                event_name = clean_event_name(event_data.get("event_name", ""))
 
                 if not url:
                     continue
 
-                event_name = clean_event_name(event_name)
-                tvg_name = f"[{sport_label}] {event_name} - {event_date} ({TAG})" if event_name else f"[{sport_label}] {event_date} ({TAG})"
-                display_name = f"[{sport_label}] {event_date} ({TAG})"
+                tvg_name = f"[{sport_label}] {event_name} ({TAG})" if event_name else f"[{sport_label}] ({TAG})"
+                display_name = f"[{sport_label}] ({TAG})"
 
                 f.write(
                     f'#EXTINF:-1 tvg-chno="{ch_no}" tvg-id="{tvg_id}" tvg-name="{tvg_name}" '
