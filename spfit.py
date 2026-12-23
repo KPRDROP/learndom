@@ -230,6 +230,7 @@ async def get_events(cached_links: set[str]) -> list[Event]:
 
             raw_name = (
                 event.attributes.get("data-q")
+                or _name_from_slug(href)
                 or event.attributes.get("title")
                 or event.text(strip=True)
             )
