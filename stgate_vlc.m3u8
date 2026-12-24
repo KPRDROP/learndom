@@ -3,16 +3,22 @@
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401874416
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401874416
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://edge1.candyshop.st/live3/tv401874416/index.m3u8?st=Bil6rH1_N2dvP5pfkXM3Og&e=1798124883
+https://edge.candyshop.st/live3/tv401874416/index.m3u8?st=b0RXKNZgxeom5rMmonywyQ&e=1798151002
 
 #EXTINF:-1 tvg-chno="2" tvg-id="NCAA.Sports.Dummy.us" tvg-name="[CFB] Wyoming Cowboys vs Tulane Green Wave | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2021/12/NCAA-Logo-500x281.png" group-title="Live Events",[CFB] Wyoming Cowboys vs Tulane Green Wave | English (STGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401874415
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401874415
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://edge.candyshop.st/live3/tv401874415/index.m3u8?st=LaYSGklc4cFtFLGotS59HA&e=1798124882
+https://edge2.candyshop.st/live3/tv401874415/index.m3u8?st=YNf47iM-5q9XRYOPjAZ1vQ&e=1798151002
 
-#EXTINF:-1 tvg-chno="3" tvg-id="UFC.247.Dummy.us" tvg-name="[UFC] Jake Paul vs Cedric Doumbe | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC-500x313.png" group-title="Live Events",[UFC] Jake Paul vs Cedric Doumbe | English (STGATE)
+#EXTINF:-1 tvg-chno="3" tvg-id="NFL.Dummy.us" tvg-name="[NFL] Houston Texans vs Philadelphia Eagles | English (STGATE)" tvg-logo="https://a.espncdn.com/combiner/i?img=/i/teamlogos/leagues/500/nfl.png" group-title="Live Events",[NFL] Houston Texans vs Philadelphia Eagles | English (STGATE)
+#EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=tv401873140
+#EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=tv401873140
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
+https://edge.candyshop.st/live3/tv401873140/index.m3u8?st=RJlfgflWSfRKgWablfF3rg&e=1798151003
+
+#EXTINF:-1 tvg-chno="4" tvg-id="UFC.247.Dummy.us" tvg-name="[UFC] Jake Paul vs Cedric Doumbe | English (STGATE)" tvg-logo="https://1000logos.net/wp-content/uploads/2017/06/Logo-UFC-500x313.png" group-title="Live Events",[UFC] Jake Paul vs Cedric Doumbe | English (STGATE)
 #EXTVLCOPT:http-referrer=https://xstream.st/livetv.php?stream=box1
 #EXTVLCOPT:http-origin=https://xstream.st/livetv.php?stream=box1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0
-https://candyshop.st/live3/box1/index.m3u8?st=fFKDCzvhHXlZRhydCx6wcQ&e=1798124884
+https://edge3.candyshop.st/live3/box1/index.m3u8?st=JMdN2_0FlPv2KoSRFTiJ1w&e=1798151003
