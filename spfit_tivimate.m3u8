@@ -1,9 +1,9 @@
 #EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz"
-# Last Updated: 2026-12-25 20:58 UTC
-# Total Streams: 5
+# Last Updated: 2026-12-25 21:59 UTC
+# Total Streams: 6
 
 #EXTINF:-1 tvg-chno="1" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Fri Dec 25 2026 · 23:30 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Fri Dec 25 2026 · 23:30 +04 (SPFIT)
-https://bytebloom.s3.eu-north-1.amazonaws.com/celtics.m3u8|referer=https://sportsembed.store/|origin=https://sportsembed.store|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36
+https://bytebloom.s3.eu-north-1.amazonaws.com/knicks.m3u8|referer=https://sportsembed.store/|origin=https://sportsembed.store|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36
 
 #EXTINF:-1 tvg-chno="2" tvg-id="Basketball.Dummy.us" tvg-name="[NBA] Sat Dec 26 2026 · 02:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/04/Basketball-Emoji-1536x864.png" group-title="Live Events",[NBA] Sat Dec 26 2026 · 02:00 +04 (SPFIT)
 https://bytebloom.s3.eu-north-1.amazonaws.com/lakers.m3u8|referer=https://sportsembed.store/|origin=https://sportsembed.store|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36
@@ -15,5 +15,8 @@ https://bytebloom.s3.eu-north-1.amazonaws.com/timberwolves.m3u8|referer=https://
 https://bytebloom.s3.eu-north-1.amazonaws.com/warriors.m3u8|referer=https://sportsembed.store/|origin=https://sportsembed.store|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36
 
 #EXTINF:-1 tvg-chno="5" tvg-id="Football.Dummy.us" tvg-name="[NFL] Fri Dec 25 2026 · 22:00 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] Fri Dec 25 2026 · 22:00 +04 (SPFIT)
-https://bytebloom.s3.eu-north-1.amazonaws.com/espn.m3u8|referer=https://sportsembed.store/|origin=https://sportsembed.store|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36
+https://bytebloom.s3.eu-north-1.amazonaws.com/tsn.m3u8|referer=https://sportsembed.store/|origin=https://sportsembed.store|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36
+
+#EXTINF:-1 tvg-chno="6" tvg-id="Football.Dummy.us" tvg-name="[NFL] Sat Dec 26 2026 · 01:30 +04 (SPFIT)" tvg-logo="https://1000logos.net/wp-content/uploads/2024/01/Football-Emoji-500x281.png" group-title="Live Events",[NFL] Sat Dec 26 2026 · 01:30 +04 (SPFIT)
+https://bytebloom.s3.eu-north-1.amazonaws.com/tsn.m3u8|referer=https://sportsembed.store/|origin=https://sportsembed.store|user-agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20Chrome%2F120.0.0.0%20Safari%2F537.36
 
